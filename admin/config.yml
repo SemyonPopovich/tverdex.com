@@ -11,13 +11,6 @@ collections:
   - name: site
     label: Сайт
     files:
-      - name: images
-        label: Картинки сайта
-        file: data/images.json
-        fields:
-          - { label: 'Шапка Главная, слайд 2', name: hero2, widget: image, required: false }
-          - { label: 'Шапка О компании', name: about_hero, widget: image, required: false }
-          - { label: 'Шапка Контакты', name: contacts_hero, widget: image, required: false }
       - name: news
         label: Новости
         file: data/news.json
@@ -25,17 +18,35 @@ collections:
           - label: Новости
             name: items
             widget: list
-            summary: '{{fields.title_ru}}'
+            summary: '{{fields.date}} — {{fields.title_ru}}'
             fields:
+              - { label: 'Дата', name: date, widget: datetime, date_format: 'YYYY-MM-DD', time_format: false, format: 'YYYY-MM-DD', required: true }
+              - { label: 'Фото новости', name: image, widget: image, required: false }
+              - { label: 'Ссылка «Подробнее» (необязательно)', name: link, widget: string, required: false }
               - { label: 'Метка RU', name: tag_ru, widget: string, required: false }
               - { label: 'Метка EN', name: tag_en, widget: string, required: false }
               - { label: 'Метка ZH', name: tag_zh, widget: string, required: false }
-              - { label: 'Дата RU', name: date_ru, widget: string, required: false }
-              - { label: 'Дата EN', name: date_en, widget: string, required: false }
-              - { label: 'Дата ZH', name: date_zh, widget: string, required: false }
               - { label: 'Заголовок RU', name: title_ru, widget: string }
               - { label: 'Заголовок EN', name: title_en, widget: string, required: false }
               - { label: 'Заголовок ZH', name: title_zh, widget: string, required: false }
               - { label: 'Текст RU', name: text_ru, widget: text }
               - { label: 'Текст EN', name: text_en, widget: text, required: false }
               - { label: 'Текст ZH', name: text_zh, widget: text, required: false }
+      - name: images
+        label: Картинки сайта
+        file: data/images.json
+        fields:
+          - { label: 'Главная, слайд 1', name: hero1, widget: image, required: false }
+          - { label: 'Главная, слайд 2', name: hero2, widget: image, required: false }
+          - { label: 'Главная, слайд 3', name: hero3, widget: image, required: false }
+          - { label: 'Главная, слайд 4', name: hero4, widget: image, required: false }
+          - { label: 'Главная, слайд 5', name: hero5, widget: image, required: false }
+          - { label: 'Шапка: О компании', name: about_hero, widget: image, required: false }
+          - { label: 'Шапка: Наши преимущества', name: advantages_hero, widget: image, required: false }
+          - { label: 'Шапка: Новости', name: news_hero, widget: image, required: false }
+          - { label: 'Шапка: Контакты', name: contacts_hero, widget: image, required: false }
+          - { label: 'Шапка: Ключевые технологии', name: technology_hero, widget: image, required: false }
+          - { label: 'Технологии 1', name: tech1, widget: image, required: false }
+          - { label: 'Технологии 2', name: tech2, widget: image, required: false }
+          - { label: 'Технологии 3', name: tech3, widget: image, required: false }
+          - { label: 'Технологии 4', name: tech4, widget: image, required: false }

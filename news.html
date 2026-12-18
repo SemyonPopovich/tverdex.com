@@ -43,7 +43,7 @@
 
 <section class="page-hero cat-hero">
   <!-- ФОТО ШАПКИ: assets/img/parts/ball-mill/hero.webp — без затемнения, высота задаётся  (.cat-hero, min-height) -->
-   <img class="cat-hero-img" src="assets/img/mainpg-hero/news.webp" alt="шапка" onerror="this.remove()">
+   <img class="cat-hero-img" data-cms-img="news_hero" src="assets/img/mainpg-hero/news.webp" alt="шапка" onerror="this.remove()">
    <div class="wrap">
       <span class="section-tag"></span>
       <h1>Новости компании TverDEX</h1>
@@ -53,7 +53,7 @@
 
 <section>
   <div class="wrap">
-    <div class="news-grid">
+    <div class="news-grid" data-cms-news>
 
       <div class="news-card">
         <!-- ФОТО: assets/img/news/news-01.webp -->
@@ -172,6 +172,7 @@
 </footer>
 
 <script src="assets/js/main.js"></script>
+<script src="assets/js/cms-data.js"></script>
 <script src="assets/js/i18n.js"></script>
 </body>
 </html>

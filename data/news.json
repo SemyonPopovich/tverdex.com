@@ -1,1 +1,76 @@
-{"items": []}
+{
+  "items": [
+    {
+      "date": "2026-01-01",
+      "tag_ru": "РЫНОК",
+      "tag_en": "MARKET",
+      "tag_zh": "市场",
+      "title_ru": "TverDEX выходит на зарубежные рынки",
+      "title_en": "TverDEX enters foreign markets",
+      "title_zh": "TverDEX 进入海外市场",
+      "text_ru": "Начинаем приём заявок на изготовление запчастей под заказ для зарубежных клиентов (Центральная Азия и Россия).",
+      "text_en": "We are starting to accept orders for made-to-order spare parts for foreign customers (Central Asia and Russia).",
+      "text_zh": "开始接受海外客户（中亚和俄罗斯）的配件定制订单。"
+    },
+    {
+      "date": "2026-02-01",
+      "tag_ru": "КАТАЛОГ",
+      "tag_en": "CATALOG",
+      "tag_zh": "目录",
+      "title_ru": "Расширен каталог: новые категории запчастей",
+      "title_en": "Catalog expanded: new spare part categories",
+      "title_zh": "目录扩充：新增配件类别",
+      "text_ru": "Наша новая высокотвёрдая и высокопрочная железоосновная износостойкая продукция начала выходить на зарубежные рынки. На этапе продвижения и применения в Китае в 2025 году пользователи оставили хорошие отзывы.",
+      "text_en": "Our new high-hardness, high-strength iron-based wear-resistant product has begun to enter foreign markets. During its promotion and use in China in 2025, users left good feedback.",
+      "text_zh": "我们新研发的高硬度、高强度铁基耐磨产品已开始进入海外市场。2025 年在中国推广和应用阶段，用户反馈良好。"
+    },
+    {
+      "date": "2026-09-01",
+      "tag_ru": "ОБУЧЕНИЕ",
+      "tag_en": "TRAINING",
+      "tag_zh": "培训",
+      "title_ru": "Сотрудники TverDEX прошли обучение на заводе",
+      "title_en": "TverDEX employees completed training at the factory",
+      "title_zh": "TverDEX 员工完成工厂培训",
+      "text_ru": "Сотрудники изучили производственные процессы и стандарты качества, чтобы улучшить контроль качества продукции и обслуживание клиентов.",
+      "text_en": "Employees studied production processes and quality standards in order to improve product quality control and customer service.",
+      "text_zh": "员工学习了生产工艺和质量标准，以提升产品质量控制和客户服务水平。"
+    },
+    {
+      "date": "2026-10-01",
+      "tag_ru": "СОБЫТИЯ КОМПАНИИ",
+      "tag_en": "COMPANY EVENTS",
+      "tag_zh": "公司活动",
+      "title_ru": "TverDEX готовится к выставке",
+      "title_en": "TverDEX is preparing for an exhibition",
+      "title_zh": "TverDEX 筹备参展",
+      "text_ru": "В октябре TverDEX активно готовится к предстоящей отраслевой выставке, чтобы представить свою продукцию и встретиться с партнёрами.",
+      "text_en": "In October TverDEX is actively preparing for the upcoming industry exhibition to present its products and meet partners.",
+      "text_zh": "10 月，TverDEX 正积极筹备即将举行的行业展会，以展示产品并会见合作伙伴。"
+    },
+    {
+      "date": "2026-11-01",
+      "tag_ru": "ВЫСТАВКА",
+      "tag_en": "EXHIBITION",
+      "tag_zh": "展会",
+      "title_ru": "TverDEX примет участие в отраслевой выставке",
+      "title_en": "TverDEX to take part in an industry exhibition",
+      "title_zh": "TverDEX 将参加行业展会",
+      "text_ru": "Представим каталог запчастей и обсудим условия сотрудничества с российскими партнёрами.",
+      "text_en": "We will present our spare parts catalog and discuss terms of cooperation with Russian partners.",
+      "text_zh": "我们将展示配件目录，并与俄罗斯合作伙伴洽谈合作条件。"
+    },
+    {
+      "date": "2027-01-01",
+      "tag_ru": "СООБЩЕНИЕ",
+      "tag_en": "ANNOUNCEMENT",
+      "tag_zh": "通知",
+      "title_ru": "Следите за новостями!",
+      "title_en": "Stay tuned for news!",
+      "title_zh": "敬请关注最新动态！",
+      "text_ru": "TverDEX готовится к участию в международной выставке за рубежом. Подробности и даты проведения уточняйте у нас!",
+      "text_en": "TverDEX is preparing to take part in an international exhibition abroad. Ask us for details and dates!",
+      "text_zh": "TverDEX 正在筹备参加海外国际展会。详情和日期请向我们咨询！"
+    }
+  ]
+}

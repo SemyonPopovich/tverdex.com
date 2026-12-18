@@ -44,7 +44,7 @@
   <!-- ФОТО HERO: assets/img/hero/1.jpg, 2.jpg, 3.webp — по одному фото на каждый слайд.
        Нет файла — на этом слайде виден фон fabric.jpg. Тексты слайдов правьте ниже, внутри <div class="hero-panel">. -->
   <div class="hero-slide active">
-    <img class="hero-bg" src="assets/img/hero/1.webp" data-src-zh="assets/img/hero/1-zh.webp" data-src-en="assets/img/hero/1-en.webp">
+    <img class="hero-bg" data-cms-img="hero1" src="assets/img/hero/1.webp" data-src-zh="assets/img/hero/1-zh.webp" data-src-en="assets/img/hero/1-en.webp">
     <div class="hero-panel">
       <div class="hero-eyebrow"><span class="dash"></span>Обновление</div>
       <h1>Более прочный продукт<em></em></h1>
@@ -56,7 +56,7 @@
     </div>
   </div>
   <div class="hero-slide">
-    <img class="hero-bg" src="assets/img/hero/2.webp" alt="" onerror="this.remove()">
+    <img class="hero-bg" data-cms-img="hero2" src="assets/img/hero/2.webp" alt="" onerror="this.remove()">
     <div class="hero-panel">
       <div class="hero-eyebrow"><span class="dash"></span>ТЕХПОДДЕРЖКА</div>
       <h1>Профессиональная техническая <em> поддержка</em></h1>
@@ -68,7 +68,7 @@
     </div>
   </div>
   <div class="hero-slide">
-    <img class="hero-bg" src="assets/img/hero/3.webp" alt="" onerror="this.remove()">
+    <img class="hero-bg" data-cms-img="hero3" src="assets/img/hero/3.webp" alt="" onerror="this.remove()">
     <div class="hero-panel">
       <div class="hero-eyebrow"><span class="dash"></span>ПРОИЗВОДСТВО</div>
       <h1>Собственный завод — <em>полный цикл производства</em></h1>
@@ -80,7 +80,7 @@
     </div>
   </div>
   <div class="hero-slide">
-    <img class="hero-bg" src="assets/img/hero/4.webp" alt="" onerror="this.remove()">
+    <img class="hero-bg" data-cms-img="hero4" src="assets/img/hero/4.webp" alt="" onerror="this.remove()">
     <div class="hero-panel">
       <div class="hero-eyebrow"><span class="dash"></span>СОБСТВЕННЫЙ ЗАВОД В КИТАЕ</div>
       <h1> <em>Запчасти для дробилок и мельниц </em>любых марок под заказ</h1>
@@ -92,7 +92,7 @@
     </div>
   </div>
   <div class="hero-slide">
-    <img class="hero-bg" src="assets/img/hero/5.webp" alt="" onerror="this.remove()">
+    <img class="hero-bg" data-cms-img="hero5" src="assets/img/hero/5.webp" alt="" onerror="this.remove()">
     <div class="hero-panel">
       <div class="hero-eyebrow"><span class="dash"></span>Контроль качества</div>
       <h1> <em>Полный контроль качества на всех этапах, </em>контролируемое качество.</h1>
@@ -230,7 +230,7 @@
 
     <div class="tech-card">
       <div class="tech-card__img">
-        <img src="assets/img/technology/tech1.webp" alt="Высокопрочные сплавные стержни">
+        <img data-cms-img="tech1" src="assets/img/technology/tech1.webp" alt="Высокопрочные сплавные стержни">
       </div>
       <h3 class="tech-card__title">Высокопрочные сплавные стержни</h3>
       <p class="tech-card__desc">Отливки для дробящих плит, брони чаши, подвижного конуса, бандажа валка...</p>
@@ -238,7 +238,7 @@
 
     <div class="tech-card">
       <div class="tech-card__img">
-        <img src="assets/img/technology/tech2.webp" alt="Процесс горячей запрессовки">
+        <img data-cms-img="tech2" src="assets/img/technology/tech2.webp" alt="Процесс горячей запрессовки">
       </div>
       <h3 class="tech-card__title">Процесс горячей запрессовки</h3>
       <p class="tech-card__desc">Технология внедрения нашей компании обеспечивает металлургическое соединение.</p>
@@ -246,7 +246,7 @@
 
     <div class="tech-card">
       <div class="tech-card__img">
-        <img src="assets/img/technology/tech3.webp" alt="Готовая деталь">
+        <img data-cms-img="tech3" src="assets/img/technology/tech3.webp" alt="Готовая деталь">
       </div>
       <h3 class="tech-card__title">Готовая деталь</h3>
       <p class="tech-card__desc">Наша технология комплексна, зрела и обеспечивает масштабное производство с контролируемой себестоимостью.</p>
@@ -254,7 +254,7 @@
 
     <div class="tech-card">
       <div class="tech-card__img">
-        <img src="assets/img/technology/tech4.webp" alt="Надежная защита от износа">
+        <img data-cms-img="tech4" src="assets/img/technology/tech4.webp" alt="Надежная защита от износа">
       </div>
       <h3 class="tech-card__title">Надежная защита от износа</h3>
       <p class="tech-card__desc">Готовое изделие с армирующими легированными стержнями.Износостойкость значительно повышена, а износ равномерный.</p>
@@ -272,7 +272,7 @@
       <div><span class="section-tag">Новости</span><h2>Последние новости компании</h2></div>
       <p>Расширение каталога запчастей, новости производства, участие в отраслевых выставках.</p>
     </div>
-    <div class="news-grid">
+    <div class="news-grid" data-cms-news data-limit="3">
       <div class="news-card">
         <div class="news-thumb"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="7" width="18" height="13" rx="1"/><path d="M8 7V4h8v3"/></svg></div>
         <div class="news-body"><span class="news-date">2026</span><h3>TverDEX выходит на зарубежные рынки</h3><p>Начинаем приём заявок на изготовление запчастей под заказ для зарубежных клиентов (Центральная Азия и Россия).</p></div>
@@ -361,6 +361,7 @@
 </footer>
 
 <script src="assets/js/main.js"></script>
+<script src="assets/js/cms-data.js"></script>
 <script src="assets/js/hero-slider.js"></script>
 <script src="assets/js/i18n.js"></script>
 </body>
