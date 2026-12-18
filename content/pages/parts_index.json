@@ -1,0 +1,284 @@
+{
+  "seo": {
+    "title": {
+      "ru": "Каталог продукции — TverDEX",
+      "en": "Product Catalog — TverDEX",
+      "zh": "产品目录 — TverDEX"
+    },
+    "description": {
+      "ru": "Полный каталог продукции TverDEX для дробильного и мельничного оборудования: запчасти под заказ по чертежу, артикулу или фото.",
+      "en": "Full TverDEX product catalog for crushing and grinding equipment: spare parts made to order from a drawing, part number or photo.",
+      "zh": "TverDEX 破碎与磨粉设备产品完整目录：依据图纸、编号或照片定制配件。"
+    }
+  },
+  "s1": {
+    "img1": "/assets/img/parts-hero/hero.webp",
+    "t1": {
+      "ru": "Каталог продукции TverDEX",
+      "en": "TverDEX Product Catalog",
+      "zh": "TverDEX 产品目录"
+    }
+  },
+  "s2": {
+    "t1": {
+      "ru": "Каталог",
+      "en": "Catalog",
+      "zh": "目录"
+    },
+    "t2": {
+      "ru": "Запчасти для дробильного оборудования",
+      "en": "Parts of the crushing equipment",
+      "zh": "破碎设备配件"
+    },
+    "t3": {
+      "ru": "Изготавливаем под заказ детали для дробилок и мельниц. Выберите тип оборудования или пришлите фото детали.",
+      "en": "We make parts to order for crushers and mills. Choose the equipment type or send a photo of the part.",
+      "zh": "我们为破碎机和磨机定制生产配件。请选择设备类型，或发送配件照片。"
+    },
+    "img1": "/assets/img/parts/jaw-crusher.webp",
+    "t4": {
+      "ru": "Детали щёковой дробилки",
+      "en": "Jaw crusher parts",
+      "zh": "颚式破碎机配件"
+    },
+    "t5": {
+      "ru": "Подробнее",
+      "en": "Details",
+      "zh": "详情"
+    },
+    "t6": {
+      "ru": "Запросить подбор →",
+      "en": "Request selection →",
+      "zh": "咨询选型 →"
+    },
+    "img2": "/assets/img/parts/cone-crusher.webp",
+    "t7": {
+      "ru": "Детали конусной дробилки",
+      "en": "Cone crusher parts",
+      "zh": "圆锥破碎机配件"
+    },
+    "t8": {
+      "ru": "Подробнее",
+      "en": "Details",
+      "zh": "详情"
+    },
+    "t9": {
+      "ru": "Запросить подбор →",
+      "en": "Request selection →",
+      "zh": "咨询选型 →"
+    },
+    "img3": "/assets/img/parts/impact-crusher.webp",
+    "t10": {
+      "ru": "Детали роторной дробилки",
+      "en": "Rotary (impact) crusher parts",
+      "zh": "反击式破碎机配件"
+    },
+    "t11": {
+      "ru": "Подробнее",
+      "en": "Details",
+      "zh": "详情"
+    },
+    "t12": {
+      "ru": "Запросить подбор →",
+      "en": "Request selection →",
+      "zh": "咨询选型 →"
+    },
+    "img4": "/assets/img/parts/sand-making-crusher.webp",
+    "t13": {
+      "ru": "Детали дробилки для производства песка",
+      "en": "Sand-making crusher parts",
+      "zh": "制砂机配件"
+    },
+    "t14": {
+      "ru": "Подробнее",
+      "en": "Details",
+      "zh": "详情"
+    },
+    "t15": {
+      "ru": "Запросить подбор →",
+      "en": "Request selection →",
+      "zh": "咨询选型 →"
+    },
+    "img5": "/assets/img/parts/hammer-crusher.webp",
+    "t16": {
+      "ru": "Детали молотковой дробилки",
+      "en": "Hammer crusher parts",
+      "zh": "锤式破碎机配件"
+    },
+    "t17": {
+      "ru": "Подробнее",
+      "en": "Details",
+      "zh": "详情"
+    },
+    "t18": {
+      "ru": "Запросить подбор →",
+      "en": "Request selection →",
+      "zh": "咨询选型 →"
+    },
+    "img6": "/assets/img/parts/double-roller-crusher.webp",
+    "t19": {
+      "ru": "Детали для двухвалковых дробилок",
+      "en": "Double-roller crusher parts",
+      "zh": "双辊破碎机配件"
+    },
+    "t20": {
+      "ru": "Подробнее",
+      "en": "Details",
+      "zh": "详情"
+    },
+    "t21": {
+      "ru": "Запросить подбор →",
+      "en": "Request selection →",
+      "zh": "咨询选型 →"
+    }
+  },
+  "s3": {
+    "t1": {
+      "ru": "Запчасти для мельничного оборудования",
+      "en": "Parts of the grinding equipment",
+      "zh": "磨粉设备配件"
+    },
+    "img1": "/assets/img/parts/ball-mill.webp",
+    "t2": {
+      "ru": "Детали шаровой мельницы",
+      "en": "Ball mill parts",
+      "zh": "球磨机配件"
+    },
+    "t3": {
+      "ru": "Подробнее",
+      "en": "Details",
+      "zh": "详情"
+    },
+    "t4": {
+      "ru": "Запросить подбор →",
+      "en": "Request selection →",
+      "zh": "咨询选型 →"
+    },
+    "img2": "/assets/img/parts/other-mill.webp",
+    "t5": {
+      "ru": "Детали для других типов мельниц",
+      "en": "Parts for other types of mills",
+      "zh": "其他类型磨机配件"
+    },
+    "t6": {
+      "ru": "Подробнее",
+      "en": "Details",
+      "zh": "详情"
+    },
+    "t7": {
+      "ru": "Запросить подбор →",
+      "en": "Request selection →",
+      "zh": "咨询选型 →"
+    },
+    "img3": "/assets/img/parts/high-presure-mill.webp",
+    "t8": {
+      "ru": "Детали мельниц высокого давления",
+      "en": "High-pressure mill parts",
+      "zh": "高压磨机配件"
+    },
+    "t9": {
+      "ru": "Подробнее",
+      "en": "Details",
+      "zh": "详情"
+    },
+    "t10": {
+      "ru": "Запросить подбор →",
+      "en": "Request selection →",
+      "zh": "咨询选型 →"
+    }
+  },
+  "s4": {
+    "t1": {
+      "ru": "Прочие отливки",
+      "en": "Other castings",
+      "zh": "其他铸件"
+    },
+    "img1": "/assets/img/parts/other-cast-parts.webp",
+    "t2": {
+      "ru": "Прочие литые детали",
+      "en": "Other cast parts",
+      "zh": "其他铸件"
+    },
+    "t3": {
+      "ru": "Подробнее",
+      "en": "Details",
+      "zh": "详情"
+    },
+    "t4": {
+      "ru": "Запросить подбор →",
+      "en": "Request selection →",
+      "zh": "咨询选型 →"
+    },
+    "img2": "/assets/img/parts/cast-parts/toothed liner.webp",
+    "t5": {
+      "ru": "Зубчатая футеровочная плита",
+      "en": "Toothed liner plate",
+      "zh": "齿形衬板"
+    },
+    "img3": "/assets/img/parts/cast-parts/comb plate.webp",
+    "t6": {
+      "ru": "Гребёнчатая плита",
+      "en": "Comb plate",
+      "zh": "梳齿板"
+    },
+    "img4": "/assets/img/parts/cast-parts/lobed ring.webp",
+    "t7": {
+      "ru": "Зубчатое кольцо",
+      "en": "Toothed ring",
+      "zh": "齿环"
+    },
+    "img5": "/assets/img/parts/cast-parts/hinge beam.webp",
+    "t8": {
+      "ru": "Шарнирная балка",
+      "en": "Hinge Beam",
+      "zh": "铰链梁"
+    },
+    "img6": "/assets/img/parts/cast-parts/ball mill liner.webp",
+    "t9": {
+      "ru": "футеровка шаровой мельницы",
+      "en": "ball mill liner",
+      "zh": "球磨机衬板"
+    }
+  },
+  "s5": {
+    "t1": {
+      "ru": "Запчасти для прочего оборудования",
+      "en": "Parts of the other equipment",
+      "zh": "其他矿山设备配件"
+    },
+    "img1": "/assets/img/parts/wear-parts-mining.webp",
+    "t2": {
+      "ru": "Другие быстроизнашиваемые детали для горного оборудования",
+      "en": "Other wear parts for mining equipment",
+      "zh": "其他矿山设备易损件"
+    },
+    "t3": {
+      "ru": "Подробнее",
+      "en": "Details",
+      "zh": "详情"
+    },
+    "t4": {
+      "ru": "Запросить подбор →",
+      "en": "Request selection →",
+      "zh": "咨询选型 →"
+    },
+    "img2": "/assets/img/parts/cast-parts/idler.webp",
+    "t5": {
+      "ru": "Ролик",
+      "en": "Roller",
+      "zh": "托辊"
+    },
+    "img3": "/assets/img/parts/cast-parts/gayki.webp",
+    "t6": {
+      "ru": "Болт",
+      "en": "bolt",
+      "zh": "螺栓"
+    },
+    "img4": "/assets/img/parts/cast-parts/seda.webp",
+    "t7": {
+      "ru": "Сито",
+      "en": "Screen mesh",
+      "zh": "筛网"
+    }
+  }
+}

@@ -1,0 +1,154 @@
+{
+  "rows": [
+    {
+      "image": "/assets/img/parts/wear-parts-mining/lolik.webp",
+      "title_ru": "Ролик",
+      "title_en": "Roller",
+      "title_zh": "托辊",
+      "text_ru": "рабочий орган, передающий нагрузку и обеспечивающий вращение.Подбираем размеры и материал под вашу технику.",
+      "text_en": "A working element that transmits load and provides rotation. We select dimensions and material for your equipment.",
+      "text_zh": "传递载荷并实现旋转的工作部件。根据您的设备选配尺寸和材料。"
+    },
+    {
+      "image": "/assets/img/parts/wear-parts-mining/seda.webp",
+      "title_ru": "Сито",
+      "title_en": "Screen mesh",
+      "title_zh": "筛网",
+      "text_ru": "Сито виброгрохота разделяет материал по крупности. Подбираем размер ячеек и материал под ваш материал",
+      "text_en": "The vibrating screen mesh separates material by size. We select the mesh size and material for your material.",
+      "text_zh": "振动筛筛网按粒度分离物料。根据您的物料选配筛孔尺寸和材质。"
+    },
+    {
+      "image": "/assets/img/parts/wear-parts-mining/podshipniki.webp",
+      "title_ru": "Подшипники",
+      "title_en": "Bearings",
+      "title_zh": "轴承",
+      "text_ru": "Подшипники для дробильного и горного оборудования выдерживают высокие нагрузки и обеспечивают плавное вращение узлов.",
+      "text_en": "Bearings for crushing and mining equipment withstand high loads and ensure smooth rotation of assemblies.",
+      "text_zh": "破碎和矿山设备用轴承可承受高载荷，保证各部件平稳转动。"
+    },
+    {
+      "image": "/assets/img/parts/wear-parts-mining/gayki.webp",
+      "title_ru": "Болт",
+      "title_en": "bolt",
+      "title_zh": "螺栓",
+      "text_ru": "Это крепёжная деталь в виде стержня с резьбой и головкой, обычно применяемая в паре с гайкой.",
+      "text_en": "A bolt is a threaded fastener with a head, typically used together with a nut.",
+      "text_zh": "螺栓是一种带螺纹和头部的杆状紧固件，通常与螺母配合使用"
+    },
+    {
+      "image": "/assets/img/parts/wear-parts-mining/other.webp",
+      "title_ru": "другие",
+      "title_en": "Other",
+      "title_zh": "其他",
+      "text_ru": "Другие быстроизнашивающиеся детали горного оборудования — изготавливаем по вашему требованию.",
+      "text_en": "Other wear parts for mining equipment — made to your requirements.",
+      "text_zh": "其他矿山设备易损件——按您的要求制作。"
+    }
+  ],
+  "seo": {
+    "title": {
+      "ru": "Другие быстроизнашиваемые детали для горного оборудования — TverDEX",
+      "en": "Other Wear Parts for Mining Equipment — TverDEX",
+      "zh": "其他矿山设备易损件 — TverDEX"
+    },
+    "description": {
+      "ru": "Другие быстроизнашиваемые детали для горного оборудования: изготовление под заказ на собственном заводе, по чертежу, артикулу или фото.",
+      "en": "Other wear parts for mining equipment: made to order at our own factory, from a drawing, part number or photo.",
+      "zh": "其他矿山设备易损件：自有工厂定制生产，依据图纸、编号或照片。"
+    }
+  },
+  "s1": {
+    "img1": "/assets/img/parts/wear-parts-mining/hero.webp",
+    "t1": {
+      "ru": "Продукция",
+      "en": "Products",
+      "zh": "产品"
+    },
+    "t2": {
+      "ru": "Другие быстроизнашиваемые детали для горного оборудования",
+      "en": "Other wear parts for mining equipment",
+      "zh": "其他矿山设备易损件"
+    },
+    "t3": {
+      "ru": "Изготавливаем быстроизнашиваемые детали для горного оборудования под заказ: по чертежу, артикулу или фотографии.",
+      "en": "We make wear parts for mining equipment to order: from a drawing, part number or photo.",
+      "zh": "我们按订单生产矿山设备易损件：依据图纸、编号或照片。"
+    }
+  },
+  "s2": {
+    "t1": {
+      "ru": "Особенности и преимущества",
+      "en": "Features and Advantages",
+      "zh": "特点与优势"
+    },
+    "t2": {
+      "ru": "Износостойкость в карьере:",
+      "en": "Wear resistance in the quarry:",
+      "zh": "矿场中的耐磨性："
+    },
+    "t3": {
+      "ru": "Подбор горно-шахтного оборудования и комплектующих с учётом условий работы и характеристик породы.",
+      "en": "Mining machinery parts selected according to your working conditions and ore characteristics.",
+      "zh": "根据您的作业条件和矿石特性选配矿山机械配件"
+    },
+    "t4": {
+      "ru": "Совместимость с вашей техникой:",
+      "en": "Compatibility with your equipment:",
+      "zh": "与您的设备兼容："
+    },
+    "t5": {
+      "ru": "Комплектующие изготавливаются по чертежам,что обеспечивает взаимную совместимость деталей и надёжную установку.",
+      "en": "parts are manufactured from drawings, ensuring all components match each other and fit reliably.",
+      "zh": "配件依据图纸制作，确保各配件之间以及与原设备相互匹配"
+    },
+    "t6": {
+      "ru": "Меньше простоев техники:",
+      "en": "Less equipment downtime:",
+      "zh": "减少设备停机："
+    },
+    "t7": {
+      "ru": "Правильно подобранные комплектующие увеличивают межсервисный интервал и сокращают простои горно-шахтного оборудования.",
+      "en": "Properly selected parts help you work longer between replacements and stop the equipment less often.",
+      "zh": "选配得当的配件可延长更换间隔，减少设备停机。"
+    },
+    "t8": {
+      "ru": "Подбор:",
+      "en": "Selection:",
+      "zh": "选型："
+    },
+    "t9": {
+      "ru": "Нет чертежа — Свяжитесь с нашим техническим отделом, мы постараемся помочь определить модель",
+      "en": "No drawing? Send drawing and our engineers will determine the dimensions.",
+      "zh": "没有图纸？请联系我们的技术部门，我们会尽力帮您确定型号"
+    },
+    "t10": {
+      "ru": "Любые марки:",
+      "en": "Any brand:",
+      "zh": "适配任意品牌："
+    },
+    "t11": {
+      "ru": "Делаем быстроизнашиваемые детали для горного оборудования разных производителей — достаточно модели, чертежа.",
+      "en": "We make wear parts for mining equipment of different manufacturers — a model or drawing is enough.",
+      "zh": "可为不同厂家的矿山设备制作易损件——提供型号或图纸即可。"
+    },
+    "t12": {
+      "ru": "Изготовление под заказ:",
+      "en": "Made to order:",
+      "zh": "定制生产："
+    },
+    "t13": {
+      "ru": "Одну деталь или серию — на собственном заводе, срок согласуем заранее.",
+      "en": "A single part or a series — at our own factory, with lead time agreed in advance.",
+      "zh": "单件或批量——在自有工厂生产，交期提前约定。"
+    },
+    "img1": "/assets/img/parts/wear-parts-mining/main.webp"
+  },
+  "s3": {
+    "t1": {
+      "ru": "Запчасти",
+      "en": "Spare Parts",
+      "zh": "配件"
+    }
+  }
+}

@@ -1,0 +1,444 @@
+{
+  "seo": {
+    "title": {
+      "ru": "TverDEX — запчасти для дробильного оборудования собственного производства",
+      "en": "TverDEX — Spare Parts for Crushing Equipment, Our Own Production",
+      "zh": "TverDEX — 自主生产的破碎设备配件"
+    },
+    "description": {
+      "ru": "TverDEX — собственный завод по производству запчастей для дробилок и мельниц под заказ. Подбор размера по фото, поставки в Россию.",
+      "en": "TverDEX is an in-house factory making spare parts to order for crushers and mills. Size selection by photo, supplies to Russia.",
+      "zh": "TverDEX 是自有工厂，为破碎机和磨机定制生产配件。凭照片确定尺寸，供货俄罗斯。"
+    }
+  },
+  "s1": {
+    "img1": "/assets/img/hero/1.webp",
+    "t1": {
+      "ru": "Обновление",
+      "en": "upgrade",
+      "zh": "更新升级"
+    },
+    "t2": {
+      "ru": "Более прочный продукт",
+      "en": "A more durable product",
+      "zh": "更耐磨的产品"
+    },
+    "t3": {
+      "ru": "Получить расчёт стоимости",
+      "en": "Get a Price Quote",
+      "zh": "获取报价"
+    },
+    "t4": {
+      "ru": "Каталог запчастей",
+      "en": "Spare Parts Catalog",
+      "zh": "配件目录"
+    },
+    "img2": "/assets/img/hero/2.webp",
+    "t5": {
+      "ru": "ТЕХПОДДЕРЖКА",
+      "en": "TECHNICAL SUPPORT",
+      "zh": "技术支持"
+    },
+    "t6": {
+      "ru": "Профессиональная техническая",
+      "en": "Professional technical",
+      "zh": "专业技术"
+    },
+    "t7": {
+      "ru": "поддержка",
+      "en": "support",
+      "zh": "支持"
+    },
+    "t8": {
+      "ru": "Прислать фото",
+      "en": "Send a photo",
+      "zh": "发送照片"
+    },
+    "t9": {
+      "ru": "Как мы работаем",
+      "en": "How We Work",
+      "zh": "合作流程"
+    },
+    "img3": "/assets/img/hero/3.webp",
+    "t10": {
+      "ru": "ПРОИЗВОДСТВО",
+      "en": "PRODUCTION",
+      "zh": "生产"
+    },
+    "t11": {
+      "ru": "Собственный завод —",
+      "en": "Our own factory —",
+      "zh": "自有工厂——"
+    },
+    "t12": {
+      "ru": "полный цикл производства",
+      "en": "full production cycle",
+      "zh": "全流程生产"
+    },
+    "t13": {
+      "ru": "Подробнее о компании",
+      "en": "More about the company",
+      "zh": "了解公司详情"
+    },
+    "t14": {
+      "ru": "Связаться с нами",
+      "en": "Contact Us",
+      "zh": "立即咨询"
+    },
+    "img4": "/assets/img/hero/4.webp",
+    "t15": {
+      "ru": "СОБСТВЕННЫЙ ЗАВОД В КИТАЕ",
+      "en": "OWN FACTORY IN CHINA",
+      "zh": "中国自有工厂"
+    },
+    "t16": {
+      "ru": "Запчасти для дробилок и мельниц",
+      "en": "Spare parts for crushers and mills",
+      "zh": "破碎机和磨机配件"
+    },
+    "t17": {
+      "ru": "любых марок под заказ",
+      "en": "of any brand, made to order",
+      "zh": "适配任意品牌，定制生产"
+    },
+    "t18": {
+      "ru": "Получить расчёт стоимости",
+      "en": "Get a Price Quote",
+      "zh": "获取报价"
+    },
+    "t19": {
+      "ru": "Каталог запчастей",
+      "en": "Spare Parts Catalog",
+      "zh": "配件目录"
+    },
+    "img5": "/assets/img/hero/5.webp",
+    "t20": {
+      "ru": "Контроль качества",
+      "en": "Quality control",
+      "zh": "质量把控"
+    },
+    "t21": {
+      "ru": "Полный контроль качества на всех этапах,",
+      "en": "Full-process quality inspection,",
+      "zh": "全程质检"
+    },
+    "t22": {
+      "ru": "контролируемое качество.",
+      "en": "controllable quality.",
+      "zh": "品质可控"
+    },
+    "t23": {
+      "ru": "Получить расчёт стоимости",
+      "en": "Get a Price Quote",
+      "zh": "获取报价"
+    },
+    "t24": {
+      "ru": "Каталог запчастей",
+      "en": "Spare Parts Catalog",
+      "zh": "配件目录"
+    }
+  },
+  "s2": {
+    "t1": {
+      "ru": "О компании",
+      "en": "About Us",
+      "zh": "关于我们"
+    },
+    "t2": {
+      "ru": "TverDEX — производитель износостойких запчастей для дробилок и мельниц",
+      "en": "TverDEX — manufacturer of wear-resistant spare parts for crushers and mills",
+      "zh": "TverDEX —— 破碎机和磨机耐磨配件制造商"
+    },
+    "t3": {
+      "ru": "Мы производим износостойкие литые детали на собственном заводе в Китае — от литья и термообработки до контроля качества. Изготавливаем детали по чертежам, артикулам и фотографиям заказчика.",
+      "en": "We make wear-resistant cast parts at our own factory in China — from casting and heat treatment to quality control. We make parts from the customer's drawings, part numbers and photos.",
+      "zh": "我们在中国自有工厂生产耐磨铸件——从铸造、热处理到质量控制。可按客户的图纸、编号和照片制作配件。"
+    },
+    "t4": {
+      "ru": "Предлагаем индивидуальный подбор запчастей, прозрачные условия сотрудничества и профессиональную поддержку на русском языке.",
+      "en": "We offer individual parts selection, transparent terms of cooperation and Professional technical support.",
+      "zh": "我们提供个性化配件选型、透明的合作条件和专业的技术支持。"
+    },
+    "t5": {
+      "ru": "Собственное производство",
+      "en": "Own production",
+      "zh": "自有生产"
+    },
+    "t6": {
+      "ru": "полный цикл изготовления и контроль качества",
+      "en": "full manufacturing cycle and quality control",
+      "zh": "全流程制造与质量控制"
+    },
+    "t7": {
+      "ru": "Изготовление под заказ",
+      "en": "Made to Order",
+      "zh": "定制生产"
+    },
+    "t8": {
+      "ru": "подбор деталей по чертежам, артикулам.",
+      "en": "parts selection by drawings, part numbers .",
+      "zh": "按图纸、编号选配配件。"
+    },
+    "t9": {
+      "ru": "Техническая поддержка",
+      "en": "technical support",
+      "zh": "专业的技术支持"
+    },
+    "t10": {
+      "ru": "помощь в подборе деталей и сопровождение заказа.",
+      "en": "help with parts selection and order support.",
+      "zh": "协助配件选型并跟进订单。"
+    },
+    "t11": {
+      "ru": "Подробнее о компании →",
+      "en": "More about the company →",
+      "zh": "了解公司详情 →"
+    }
+  },
+  "s3": {
+    "t1": {
+      "ru": "Запчасти",
+      "en": "Spare Parts",
+      "zh": "配件"
+    },
+    "t2": {
+      "ru": "Более 40 категорий запчастей на собственном производстве",
+      "en": "40+ categories of spare parts from our own production",
+      "zh": "自有工厂生产 40 多个类别的配件"
+    },
+    "img1": "/assets/img/parts-home/plita.webp",
+    "t3": {
+      "ru": "Плита",
+      "en": "Plate",
+      "zh": "鄂板"
+    },
+    "img2": "/assets/img/parts-home/futerovka.webp",
+    "t4": {
+      "ru": "Футеровка",
+      "en": "Liner",
+      "zh": "衬板"
+    },
+    "img3": "/assets/img/parts-home/mantles.webp",
+    "t5": {
+      "ru": "Броня",
+      "en": "Mantle / wear armor",
+      "zh": "轧臼壁和破碎壁"
+    },
+    "img4": "/assets/img/parts-home/blow bars.webp",
+    "t6": {
+      "ru": "Била",
+      "en": "Blow bars",
+      "zh": "板锤"
+    },
+    "img5": "/assets/img/parts-home/hammers.webp",
+    "t7": {
+      "ru": "Молотки",
+      "en": "Hammers",
+      "zh": "锤头"
+    },
+    "img6": "/assets/img/parts-home/mill liners.webp",
+    "t8": {
+      "ru": "Мельницы",
+      "en": "Mills",
+      "zh": "磨机"
+    },
+    "img7": "/assets/img/parts-home/screen parts.webp",
+    "t9": {
+      "ru": "Обечайка валка",
+      "en": "Roll shell",
+      "zh": "辊皮"
+    },
+    "img8": "/assets/img/parts-home/val.webp",
+    "t10": {
+      "ru": "Другие запчасти",
+      "en": "Other components",
+      "zh": "其他配件"
+    },
+    "t11": {
+      "ru": "Смотреть весь каталог запчастей →",
+      "en": "View the full spare parts catalog →",
+      "zh": "查看完整配件目录 →"
+    },
+    "img9": "/"
+  },
+  "s4": {
+    "t1": {
+      "ru": "Ключевые технологии",
+      "en": "Key Technologies",
+      "zh": "核心技术"
+    },
+    "t2": {
+      "ru": "Наши технологии",
+      "en": "Our Technologies",
+      "zh": "我们的技术"
+    },
+    "img1": "/assets/img/technology/tech1.webp",
+    "t3": {
+      "ru": "Высокопрочные сплавные стержни",
+      "en": "High-strength alloy rods",
+      "zh": "高强度合金棒"
+    },
+    "t4": {
+      "ru": "Отливки для дробящих плит, брони чаши, подвижного конуса, бандажа валка...",
+      "en": "Castings for jaw plates, bowl liners, mantle (moving cone) liners, roll shells/tyres, etc.",
+      "zh": "用于颚板、轧臼壁,破碎壁、动锥衬板、辊皮等的铸件……"
+    },
+    "img2": "/assets/img/technology/tech2.webp",
+    "t5": {
+      "ru": "Процесс горячей запрессовки",
+      "en": "Hot shrink-fitting process",
+      "zh": "我公司的热镶嵌入工艺"
+    },
+    "t6": {
+      "ru": "Технология внедрения нашей компании обеспечивает металлургическое соединение.",
+      "en": "Our company's embedding technology provides a metallurgical bond.",
+      "zh": "我公司的嵌入工艺可实现冶金结合。"
+    },
+    "img3": "/assets/img/technology/tech3.webp",
+    "t7": {
+      "ru": "Готовая деталь",
+      "en": "Finished part",
+      "zh": "成品配件"
+    },
+    "t8": {
+      "ru": "Наша технология комплексна, зрела и обеспечивает масштабное производство с контролируемой себестоимостью.",
+      "en": "Our technology is comprehensive and mature, and enables large-scale production with controlled cost.",
+      "zh": "我们的技术系统成熟，可实现规模化生产，成本可控。"
+    },
+    "img4": "/assets/img/technology/tech4.webp",
+    "t9": {
+      "ru": "Надежная защита от износа",
+      "en": "Reliable wear protection",
+      "zh": "可靠的耐磨防护"
+    },
+    "t10": {
+      "ru": "Готовое изделие с армирующими легированными стержнями.Износостойкость значительно повышена, а износ равномерный.",
+      "en": "Finished product with reinforcing alloy rods.Wear resistance is greatly improved, and wear is uniform.",
+      "zh": "带增强合金棒的成品。耐磨性大大提升，且磨损均匀。"
+    },
+    "t11": {
+      "ru": "Подробнее о технологиях →",
+      "en": "More about our technologies →",
+      "zh": "了解更多技术 →"
+    }
+  },
+  "s5": {
+    "t1": {
+      "ru": "Новости",
+      "en": "News",
+      "zh": "新闻"
+    },
+    "t2": {
+      "ru": "Последние новости компании",
+      "en": "Latest company news",
+      "zh": "公司最新动态"
+    },
+    "t3": {
+      "ru": "Расширение каталога запчастей, новости производства, участие в отраслевых выставках.",
+      "en": "Catalog expansion, production news, participation in industry exhibitions.",
+      "zh": "目录扩充、生产动态、参加行业展会。"
+    },
+    "t4": {
+      "ru": "Все новости →",
+      "en": "All news →",
+      "zh": "全部新闻 →"
+    }
+  },
+  "s6": {
+    "t1": {
+      "ru": "Наши преимущества",
+      "en": "Our Advantages",
+      "zh": "我们的优势"
+    },
+    "t2": {
+      "ru": "Почему карьеры и ГОКи выбирают TverDEX",
+      "en": "Why quarries and mining plants choose TverDEX",
+      "zh": "采石场和矿山企业为何选择 TverDEX"
+    },
+    "t3": {
+      "ru": "01",
+      "en": "",
+      "zh": ""
+    },
+    "t4": {
+      "ru": "Собственное производство",
+      "en": "Own production",
+      "zh": "自有生产"
+    },
+    "t5": {
+      "ru": "Изготавливаем запчасти на своём заводе — контролируем качество и сроки без посредников.",
+      "en": "We make spare parts at our own factory — controlling quality and lead times with no intermediaries.",
+      "zh": "配件由自有工厂生产——无中间商，质量和交期可控。"
+    },
+    "t6": {
+      "ru": "02",
+      "en": "",
+      "zh": ""
+    },
+    "t7": {
+      "ru": "Изготовление под заказ",
+      "en": "Made to Order",
+      "zh": "定制生产"
+    },
+    "t8": {
+      "ru": "В соответствии с различными требованиями мы предлагаем индивидуальную продукцию.",
+      "en": "We offer customized products to meet different requirements.",
+      "zh": "我们根据不同需求提供定制化产品。"
+    },
+    "t9": {
+      "ru": "03",
+      "en": "",
+      "zh": ""
+    },
+    "t10": {
+      "ru": "Подбор по вашей технике",
+      "en": "Selection for your equipment",
+      "zh": "按您的设备选型"
+    },
+    "t11": {
+      "ru": "Пришлите марку и модель дробилки — подберём совместимые запчасти нашего производства.",
+      "en": "Send the brand and model of your crusher — we will select compatible spare parts from our production.",
+      "zh": "请发送破碎机的品牌和型号——我们将选配适配的自产配件。"
+    },
+    "t12": {
+      "ru": "04",
+      "en": "",
+      "zh": ""
+    },
+    "t13": {
+      "ru": "Техническая поддержка",
+      "en": "technical support",
+      "zh": "专业的技术支持"
+    },
+    "t14": {
+      "ru": "У нас выстроен систематизированный контроль качества и работает профессиональная техническая команда. Гарантируя качество продукции, мы также добились дальнейших технологических улучшений в части срока службы и прочности изделий.",
+      "en": "We have a systematic quality control system and a professional technical team. While ensuring product quality, we have also made further technological improvements to extend service life and enhance product durability.",
+      "zh": "我们有系统化的质量检验流程和专业的技术团队，在保证产品质量的同时，我们也对产品上有了进一步的技术革新"
+    },
+    "t15": {
+      "ru": "Мы выходим на рынок с более передовыми технологиями.",
+      "en": "We are entering the market with more advanced technologies.",
+      "zh": "我们带着更加先进的技术进入市场"
+    },
+    "t16": {
+      "ru": "Наша команда разработала более прочные и износостойкие стержни из сплава — после многолетней практики и доработок продукт готов, в 2025 году получил хорошие отзывы. База TverDEX делает комплектующие для дробилок и мельниц почти всех брендов под заказ (OEM) и поставляет часть со склада (OBM); поддерживаем разные способы оплаты и валюты. Сочетаем заказ и склад, делаем ставку на продукцию, снижающую затраты и повышающую эффективность, опираясь на систематизированный контроль качества и профессиональную техкоманду — и продолжаем улучшать срок службы и прочность изделий.",
+      "en": "Our team has developed stronger, more wear-resistant alloy rods. After years of field testing and refinement, the product is mature and received positive user feedback in 2025. The TverDEX production base produces OEM parts to order for crushers and mills of almost all brands, and also offers some products from stock (OBM) for fast delivery; we support multiple payment methods and currencies. We combine custom production with stock supply and focus on cost-reducing, efficiency-boosting products, backed by systematic quality control and a professional technical team — while continuing to improve service life and durability.",
+      "zh": "我们的技术团队研发了更坚固、更耐磨的合金棒复合产品，真正的做到了降本增效，改善了产品的使用寿命和坚固性——依托系统化的质检结合多年实践改进，产品已经投入中国市场，在2025年获得了良好反馈。TverDEX生产基地为几乎所有品牌的破碎机和磨机按订单（OEM）生产配件，并提供部分现货（OBM）；支持多种付款方式和货币。"
+    },
+    "t17": {
+      "ru": "Производство — Китай",
+      "en": "Production — China",
+      "zh": "生产——中国"
+    },
+    "t18": {
+      "ru": "Контроль качества на каждом этапе",
+      "en": "Quality inspection at every stage",
+      "zh": "每一环节质量检验"
+    },
+    "t19": {
+      "ru": "Подробнее о преимуществах →",
+      "en": "More about our advantages →",
+      "zh": "了解更多优势 →"
+    }
+  }
+}

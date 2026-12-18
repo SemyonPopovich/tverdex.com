@@ -1,0 +1,136 @@
+{
+  "rows": [
+    {
+      "image": "/assets/img/parts/cone-crusher/cone liner.webp",
+      "title_ru": "Броня неподвижного конуса",
+      "title_en": "Fixed cone liner (concave)",
+      "title_zh": "定锥衬板",
+      "text_ru": "Подвижный и неподвижный конусы дробильной камеры. Изготавливаем под вашу модель дробилки.",
+      "text_en": "Movable and fixed cones of the crushing chamber. Made for your crusher model.",
+      "text_zh": "破碎腔的动锥和定锥。按您的破碎机型号制作。"
+    },
+    {
+      "image": "/assets/img/parts/cone-crusher/mantle.webp",
+      "title_ru": "Броня подвижного конуса",
+      "title_en": "Movable cone liner (mantle)",
+      "title_zh": "动锥衬板",
+      "text_ru": "Сменная износостойкая поверхность рабочих органов. Подбираем материал и профиль под вашу породу.",
+      "text_en": "Replaceable wear-resistant surface of the working elements. We select material and profile for your rock.",
+      "text_zh": "破碎机的部件可更换耐磨表面。根据您的岩石选配材料和型面。"
+    },
+    {
+      "image": "/assets/img/parts/cone-crusher/other.webp",
+      "title_ru": "Другие",
+      "title_en": "Other",
+      "title_zh": "其他",
+      "text_ru": "Другие детали",
+      "text_en": "Other parts",
+      "text_zh": "其他配件"
+    }
+  ],
+  "seo": {
+    "title": {
+      "ru": "Детали конусной дробилки — TverDEX",
+      "en": "Cone Crusher Parts — TverDEX",
+      "zh": "圆锥破碎机配件 — TverDEX"
+    },
+    "description": {
+      "ru": "Детали конусной дробилки: изготовление под заказ на собственном заводе, по чертежу, артикулу или фото.",
+      "en": "Cone crusher parts: made to order at our own factory, from a drawing, part number or photo.",
+      "zh": "圆锥破碎机配件：自有工厂定制生产，依据图纸、编号或照片。"
+    }
+  },
+  "s1": {
+    "img1": "/assets/img/parts/cone-crusher/hero.webp",
+    "t1": {
+      "ru": "Продукция",
+      "en": "Products",
+      "zh": "产品"
+    },
+    "t2": {
+      "ru": "Детали конусной дробилки",
+      "en": "Cone crusher parts",
+      "zh": "圆锥破碎机配件"
+    },
+    "t3": {
+      "ru": "Изготавливаем детали конусных дробилок под заказ: по чертежу, артикулу или фотографии.",
+      "en": "We make cone crusher parts to order: from a drawing, part number or photo.",
+      "zh": "我们按订单生产圆锥破碎机配件：依据图纸、编号或照片。"
+    }
+  },
+  "s2": {
+    "t1": {
+      "ru": "Особенности и преимущества",
+      "en": "Features and Advantages",
+      "zh": "特点与优势"
+    },
+    "t2": {
+      "ru": "Износостойкость в камере дробления:",
+      "en": "Wear resistance in the crushing chamber:",
+      "zh": "破碎腔内的耐磨性："
+    },
+    "t3": {
+      "ru": "Конусы и броню изготавливаем с учётом породы, размера фракции и нагрузок в камере.",
+      "en": "Cones and liners are made taking into account the rock, fraction size and loads in the chamber.",
+      "zh": "锥体和衬板的制作综合考虑岩石、粒级和破碎腔载荷。"
+    },
+    "t4": {
+      "ru": "Плотная посадка:",
+      "en": "Tight fit:",
+      "zh": "贴合紧密："
+    },
+    "t5": {
+      "ru": "Детали делаем по чертежу или фото, чтобы броня плотно садилась на конус и чашу.",
+      "en": "Parts are made from a drawing or photo so that the liner sits tightly on the cone and bowl.",
+      "zh": "配件依据图纸或照片制作，使衬板与锥体和碗体紧密贴合。"
+    },
+    "t6": {
+      "ru": "Стабильная фракция:",
+      "en": "Stable fraction:",
+      "zh": "粒级稳定："
+    },
+    "t7": {
+      "ru": "Правильный профиль и размер деталей помогают дольше держать нужную крупность продукта.",
+      "en": "The right profile and size of parts help maintain the required product size for longer.",
+      "zh": "合适的型面和尺寸有助于更长时间保持所需的产品粒度。"
+    },
+    "t8": {
+      "ru": "Подбор:",
+      "en": "Selection:",
+      "zh": "选型："
+    },
+    "t9": {
+      "ru": "Нет чертежа —наши инженеры определят размеры.",
+      "en": "No drawing? Our engineers will determine the dimensions.",
+      "zh": "没有图纸？我们的工程师将确定尺寸。"
+    },
+    "t10": {
+      "ru": "Любые марки:",
+      "en": "Any brand:",
+      "zh": "适配任意品牌："
+    },
+    "t11": {
+      "ru": "Делаем детали конусных дробилок разных производителей — достаточно модели, чертежа или фото.",
+      "en": "We make parts for cone crushers of different manufacturers — a model, drawing or photo is enough.",
+      "zh": "可为不同厂家的圆锥破碎机制作配件——提供型号、图纸或照片即可。"
+    },
+    "t12": {
+      "ru": "Изготовление под заказ:",
+      "en": "Made to order:",
+      "zh": "定制生产："
+    },
+    "t13": {
+      "ru": "Одну деталь или серию — на собственном заводе, срок согласуем заранее.",
+      "en": "A single part or a series — at our own factory, with lead time agreed in advance.",
+      "zh": "单件或批量——在自有工厂生产，交期提前约定。"
+    },
+    "img1": "/assets/img/parts/cone-crusher/main.webp"
+  },
+  "s3": {
+    "t1": {
+      "ru": "Запчасти",
+      "en": "Spare Parts",
+      "zh": "配件"
+    }
+  }
+}

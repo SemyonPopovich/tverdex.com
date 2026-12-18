@@ -1,0 +1,163 @@
+{
+  "rows": [
+    {
+      "image": "/assets/img/parts/cast-parts/toothed liner.webp",
+      "title_ru": "Зубчатая футеровочная плита",
+      "title_en": "Toothed liner plate",
+      "title_zh": "齿形衬板",
+      "text_ru": "Зубчатая износостойкая футеровочная плита, воспринимающая удар и абразивный износ материала и защищающая корпус оборудования.",
+      "text_en": "A toothed wear-resistant liner plate that absorbs impact and abrasive wear and protects the equipment body.",
+      "text_zh": "齿形耐磨衬板，承受物料冲击和磨蚀，保护设备本体。"
+    },
+    {
+      "image": "/assets/img/parts/cast-parts/comb plate.webp",
+      "title_ru": "Гребёнчатая плита",
+      "title_en": "Comb plate",
+      "title_zh": "梳齿板",
+      "text_ru": "Обычно применяется на внутренних стенках дробилок или мельниц для восприятия ударных и абразивных нагрузок от материала, защиты корпуса оборудования и улучшения захвата и выгрузки материала.",
+      "text_en": "Usually installed on the inner walls of crushers or mills to absorb impact and abrasive loads from the material, protect the equipment body and improve material grip and discharge.",
+      "text_zh": "通常用于破碎机或磨机内壁，承受物料的冲击和磨蚀载荷，保护设备本体，并改善物料的抓取和排出。"
+    },
+    {
+      "image": "/assets/img/parts/cast-parts/lobed ring.webp",
+      "title_ru": "Зубчатое кольцо",
+      "title_en": "Toothed ring",
+      "title_zh": "齿环",
+      "text_ru": "Зубчатое кольцо — это кольцевая износостойкая деталь с зубьями, обычно применяемая внутри дробилок или мельниц для восприятия ударных и абразивных нагрузок от материала, защиты корпуса оборудования и улучшения захвата и выгрузки материала.",
+      "text_en": "A ring-shaped wear-resistant part with teeth, used inside crushers or mills to withstand impact and abrasion, protect the body and improve material grip and discharge.",
+      "text_zh": "带齿的环形耐磨件，用于破碎机或磨机内部，承受冲击和磨蚀，保护设备本体，并改善物料抓取和排出。"
+    },
+    {
+      "image": "/assets/img/parts/cast-parts/slurry pump parts.webp",
+      "title_ru": "Детали шламового насоса",
+      "title_en": "Slurry pump parts",
+      "title_zh": "渣浆泵配件",
+      "text_ru": "Служат для защиты корпуса насоса, формирования канала потока и обеспечения стабильной перекачки пульпы в условиях абразивного износа.",
+      "text_en": "Used to protect the pump casing, form the flow passage, and ensure stable slurry transportation under abrasive conditions.",
+      "text_zh": "螺旋形泵壳的作用是收集叶轮甩出的液体，引导液体平稳流向泵出口。"
+    },
+    {
+      "image": "/assets/img/parts/cast-parts/volute.webp",
+      "title_ru": "Корпус насоса",
+      "title_en": "Volute",
+      "title_zh": "泵壳",
+      "text_ru": "Назначение спирального корпуса — собирать жидкость, выбрасываемую рабочим колесом, и плавно направлять её к выходу насоса.",
+      "text_en": "The function of the spiral casing is to collect the liquid discharged by the impeller and smoothly guide it to the pump outlet.",
+      "text_zh": "螺旋形壳体的作用是将叶轮甩出的液体收集起来，并平稳地将其引导至泵的出口。"
+    },
+    {
+      "image": "/assets/img/parts/cast-parts/hinge beam.webp",
+      "title_ru": "Шарнирная балка",
+      "title_en": "Hinge Beam",
+      "title_zh": "铰链梁",
+      "text_ru": "Кубический пресс имеет шесть групп шарнирных балок, которые служат для восприятия огромных гидравлических нагрузок. Обычно это крупные высокопрочные поковки из стали.",
+      "text_en": "A cubic press has six sets of hinged beam structures, which are used to withstand huge hydraulic loads. They are usually large, high-strength forged steel parts.",
+      "text_zh": "六面顶压机有六组铰链梁结构，用来承受巨大的液压载荷。通常是大型高强度锻钢件。"
+    }
+  ],
+  "seo": {
+    "title": {
+      "ru": "Прочие литые детали — TverDEX",
+      "en": "Other Cast Parts — TverDEX",
+      "zh": "其他铸件 — TverDEX"
+    },
+    "description": {
+      "ru": "Прочие литые детали: изготовление под заказ на собственном заводе, по чертежу, артикулу или фото.",
+      "en": "Other cast parts: made to order at our own factory, from a drawing, part number or photo.",
+      "zh": "其他铸件：自有工厂定制生产，依据图纸、编号或照片。"
+    }
+  },
+  "s1": {
+    "img1": "/assets/img/parts/cast-parts/hero.webp",
+    "t1": {
+      "ru": "Продукция",
+      "en": "Products",
+      "zh": "产品"
+    },
+    "t2": {
+      "ru": "Прочие литые детали",
+      "en": "Other cast parts",
+      "zh": "其他铸件"
+    },
+    "t3": {
+      "ru": "Изготавливаем прочие литые детали под заказ: по чертежу, артикулу и фотографии.",
+      "en": "We make other cast parts to order: from a drawing, part number or photo.",
+      "zh": "我们按订单生产其他铸件：依据图纸、编号或照片。"
+    }
+  },
+  "s2": {
+    "t1": {
+      "ru": "Особенности и преимущества",
+      "en": "Features and Advantages",
+      "zh": "特点与优势"
+    },
+    "t2": {
+      "ru": "Износостойкость:",
+      "en": "Wear resistance:",
+      "zh": "耐磨性："
+    },
+    "t3": {
+      "ru": "Например быстроизнашивающиеся детали для цементной, горнодобывающей, перерабатывающей и других отраслей.",
+      "en": "For example, wear parts for the cement, mining, processing and other industries.",
+      "zh": "例如水泥、矿山、加工等行业的易损件。"
+    },
+    "t4": {
+      "ru": "Плотное прилегание:",
+      "en": "Tight fit:",
+      "zh": "贴合紧密："
+    },
+    "t5": {
+      "ru": "Изготовление по чертежам с учётом конкретной машины и конкретной детали.",
+      "en": "Made from drawings for the specific machine and part.",
+      "zh": "依据图纸，针对具体设备和具体配件制作。"
+    },
+    "t6": {
+      "ru": "Стабильное качество:",
+      "en": "Consistent quality:",
+      "zh": "质量稳定："
+    },
+    "t7": {
+      "ru": "Мы контролируем качество каждой производимой детали.",
+      "en": "We inspect the quality of every part we produce.",
+      "zh": "我们对生产的每一件配件进行质量把控。"
+    },
+    "t8": {
+      "ru": "Подбор:",
+      "en": "Selection:",
+      "zh": "选型："
+    },
+    "t9": {
+      "ru": "Нет чертежа —наши инженеры определят размеры.",
+      "en": "No drawing? Our engineers will determine the dimensions.",
+      "zh": "没有图纸？我们的工程师将确定尺寸。"
+    },
+    "t10": {
+      "ru": "Любые марки:",
+      "en": "Any brand:",
+      "zh": "适配任意品牌："
+    },
+    "t11": {
+      "ru": "Делаем детали разных производителей — достаточно модели, чертежа.",
+      "en": "We make parts for different manufacturers — a model or drawing is enough.",
+      "zh": "可制作不同厂家的配件——提供型号、图纸即可。"
+    },
+    "t12": {
+      "ru": "Изготовление под заказ:",
+      "en": "Made to order:",
+      "zh": "定制生产："
+    },
+    "t13": {
+      "ru": "Одну деталь или серию — на собственном заводе, срок согласуем заранее.",
+      "en": "A single part or a series — at our own factory, with lead time agreed in advance.",
+      "zh": "单件或批量——在自有工厂生产，交期提前约定。"
+    },
+    "img1": "/assets/img/parts/cast-parts/1.webp"
+  },
+  "s3": {
+    "t1": {
+      "ru": "Запчасти",
+      "en": "Spare Parts",
+      "zh": "配件"
+    }
+  }
+}

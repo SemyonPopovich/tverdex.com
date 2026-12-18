@@ -1,0 +1,136 @@
+{
+  "seo": {
+    "title": {
+      "ru": "Контакты — TverDEX",
+      "en": "Contacts — TverDEX",
+      "zh": "联系我们 — TverDEX"
+    },
+    "description": {
+      "ru": "Свяжитесь с TverDEX по вопросам поставки запчастей для дробильного оборудования в Россию.",
+      "en": "Contact TverDEX about supplying spare parts for crushing equipment to Russia.",
+      "zh": "就向俄罗斯供应破碎设备配件事宜，请联系 TverDEX。"
+    }
+  },
+  "s1": {
+    "img1": "/assets/img/mainpg-hero/contacts.webp",
+    "t1": {
+      "ru": "Свяжитесь с нами",
+      "en": "Get in Touch",
+      "zh": "联系我们"
+    }
+  },
+  "s2": {
+    "t1": {
+      "ru": "Написать нам в мессенджер",
+      "en": "Message Us in a Messenger",
+      "zh": "通过即时通讯工具联系我们"
+    },
+    "t2": {
+      "ru": "Telegram",
+      "en": "",
+      "zh": ""
+    },
+    "t3": {
+      "ru": "@tverdex",
+      "en": "",
+      "zh": ""
+    },
+    "t4": {
+      "ru": "WhatsApp",
+      "en": "",
+      "zh": ""
+    },
+    "t5": {
+      "ru": "TverDEX",
+      "en": "",
+      "zh": ""
+    },
+    "t6": {
+      "ru": "WeChat",
+      "en": "",
+      "zh": ""
+    },
+    "t7": {
+      "ru": "Найти по номеру",
+      "en": "Find by number",
+      "zh": "按号码搜索"
+    }
+  },
+  "s3": {
+    "t1": {
+      "ru": "Контактные данные",
+      "en": "Contact Details",
+      "zh": "联系方式"
+    },
+    "t2": {
+      "ru": "Телефон :",
+      "en": "Phone:",
+      "zh": "电话："
+    },
+    "t3": {
+      "ru": "+86 189 3066 2616",
+      "en": "",
+      "zh": ""
+    },
+    "t4": {
+      "ru": "E-mail:",
+      "en": "E-mail:",
+      "zh": "邮箱："
+    },
+    "t5": {
+      "ru": "yulia@tverdex.com",
+      "en": "",
+      "zh": ""
+    },
+    "t6": {
+      "ru": "Рабочий адрес:",
+      "en": "Work address:",
+      "zh": "工作地址："
+    },
+    "t7": {
+      "ru": "Корпус C3, №1288, ул. Цзиньган, район Пудун Новый, г. Шанхай, Китай",
+      "en": "Building C3, No. 1288, Jingang Road, Pudong New Area, Shanghai, China",
+      "zh": "中国上海市浦东新区金港路1288号C3栋"
+    },
+    "t8": {
+      "ru": "Каталог запчастей",
+      "en": "Spare Parts Catalog",
+      "zh": "配件目录"
+    },
+    "t9": {
+      "ru": "Наши преимущества",
+      "en": "Our Advantages",
+      "zh": "我们的优势"
+    },
+    "t10": {
+      "ru": "Форма заявки",
+      "en": "Request Form",
+      "zh": "需求表单"
+    },
+    "t11": {
+      "ru": "Что вас интересует?",
+      "en": "What are you interested in?",
+      "zh": "您需要什么？"
+    },
+    "t12": {
+      "ru": "Подбор запчастей",
+      "en": "Spare parts selection",
+      "zh": "配件选型"
+    },
+    "t13": {
+      "ru": "Дилерство / сотрудничество",
+      "en": "Dealership / cooperation",
+      "zh": "代理 / 合作"
+    },
+    "t14": {
+      "ru": "Другое",
+      "en": "Other",
+      "zh": "其他"
+    },
+    "t15": {
+      "ru": "Отправить заявку",
+      "en": "Submit request",
+      "zh": "提交需求"
+    }
+  }
+}

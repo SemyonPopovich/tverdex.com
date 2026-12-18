@@ -1,0 +1,136 @@
+{
+  "rows": [
+    {
+      "image": "/assets/img/parts/high-mills/1.webp",
+      "title_ru": "Мелющее кольцо",
+      "title_en": "Grinding ring",
+      "title_zh": "磨环",
+      "text_ru": "Рабочая поверхность, по которой катится мелющий ролик",
+      "text_en": "The working surface on which the grinding roller rolls.",
+      "text_zh": "磨辊滚动所依托的工作表面。"
+    },
+    {
+      "image": "/assets/img/parts/high-mills/2.webp",
+      "title_ru": "Мелющий ролик",
+      "title_en": "Grinding roller",
+      "title_zh": "磨辊",
+      "text_ru": "Под действием центробежной силы прижимается к мелющему кольцу и раздавливает материал, является основным быстроизнашивающимся элементом мельницы.",
+      "text_en": "Pressed against the grinding ring by centrifugal force, it crushes the material and is the main wear part of the mill.",
+      "text_zh": "在离心力作用下压向磨环并碾碎物料，是磨机的主要易损件。"
+    },
+    {
+      "image": "/assets/img/parts/high-mills/3.webp",
+      "title_ru": "Крестовина",
+      "title_en": "Spider (cross frame)",
+      "title_zh": "梅花架",
+      "text_ru": "Несущая конструкция, на которой закреплены мелющие ролики",
+      "text_en": "The supporting structure on which the grinding rollers are mounted.",
+      "text_zh": "用于固定磨辊的承载结构。"
+    }
+  ],
+  "seo": {
+    "title": {
+      "ru": "Детали для мельницы высокого давления — TverDEX",
+      "en": "High-Pressure Mill Parts — TverDEX",
+      "zh": "高压磨机配件 — TverDEX"
+    },
+    "description": {
+      "ru": "Детали для мельницы высокого давления: изготовление под заказ на собственном заводе, по чертежу, артикулу или фото.",
+      "en": "High-pressure mill parts: made to order at our own factory, from a drawing, part number or photo.",
+      "zh": "高压磨机配件：自有工厂定制生产，依据图纸、编号或照片。"
+    }
+  },
+  "s1": {
+    "img1": "/assets/img/parts/high-mills/hero.webp",
+    "t1": {
+      "ru": "Продукция",
+      "en": "Products",
+      "zh": "产品"
+    },
+    "t2": {
+      "ru": "Детали для мельницы высокого давления",
+      "en": "High-pressure mill parts",
+      "zh": "高压磨机配件"
+    },
+    "t3": {
+      "ru": "Изготавливаем детали мельниц высокого давления под заказ: по чертежу, артикулу или фотографии.",
+      "en": "We make high-pressure mill parts to order: from a drawing, part number or photo.",
+      "zh": "我们按订单生产高压磨机配件：依据图纸、编号或照片。"
+    }
+  },
+  "s2": {
+    "t1": {
+      "ru": "Особенности и преимущества",
+      "en": "Features and Advantages",
+      "zh": "特点与优势"
+    },
+    "t2": {
+      "ru": "Износостойкость рабочих валков:",
+      "en": "Wear resistance of working rolls:",
+      "zh": "工作辊耐磨性："
+    },
+    "t3": {
+      "ru": "Рабочие поверхности валков подбираются с учётом твёрдости материала, абразивности сырья и рабочих нагрузок, обеспечивая высокую износостойкость при эксплуатации.",
+      "en": "Roll surfaces are selected for material hardness, raw-material abrasiveness and operating loads, ensuring high wear resistance in service.",
+      "zh": "根据物料硬度、原料磨蚀性和工作载荷选配辊面，确保使用中具有较高的耐磨性。"
+    },
+    "t4": {
+      "ru": "Точная геометрия и посадка:",
+      "en": "Precise geometry and fit:",
+      "zh": "几何尺寸与配合精准："
+    },
+    "t5": {
+      "ru": "Изготавливаем комплектующие по чертежам или образцам, обеспечивая точное соответствие размеров и надёжную установку деталей.",
+      "en": "Parts are made from drawings or samples, ensuring exact dimensions and reliable installation.",
+      "zh": "配件依据图纸或样品制作，确保尺寸准确、安装可靠。"
+    },
+    "t6": {
+      "ru": "Стабильная работа оборудования:",
+      "en": "Stable equipment operation:",
+      "zh": "设备运行稳定："
+    },
+    "t7": {
+      "ru": "Точная геометрия и качество изготовления деталей способствуют равномерному распределению нагрузки и стабильной работе валкового пресса.",
+      "en": "Precise geometry and manufacturing quality ensure even load distribution and stable roller-press operation.",
+      "zh": "精准的几何尺寸和制造质量有助于载荷均匀分布，保证辊压机稳定运行。"
+    },
+    "t8": {
+      "ru": "Подбор:",
+      "en": "Selection:",
+      "zh": "选型："
+    },
+    "t9": {
+      "ru": "Нет чертежа —наши инженеры определят размеры.",
+      "en": "No drawing? Our engineers will determine the dimensions.",
+      "zh": "没有图纸？我们的工程师将确定尺寸。"
+    },
+    "t10": {
+      "ru": "Любые марки:",
+      "en": "Any brand:",
+      "zh": "适配任意品牌："
+    },
+    "t11": {
+      "ru": "Делаем детали производителей — достаточно модели, чертежа.",
+      "en": "We make parts for any manufacturer — a model or drawing is enough.",
+      "zh": "可制作各厂家配件——提供型号、图纸即可。"
+    },
+    "t12": {
+      "ru": "Изготовление под заказ:",
+      "en": "Made to order:",
+      "zh": "定制生产："
+    },
+    "t13": {
+      "ru": "Одну деталь или серию — на собственном заводе, срок согласуем заранее.",
+      "en": "A single part or a series — at our own factory, with lead time agreed in advance.",
+      "zh": "单件或批量——在自有工厂生产，交期提前约定。"
+    },
+    "img1": "/assets/img/parts/high-mills/main.webp"
+  },
+  "s3": {
+    "t1": {
+      "ru": "Запчасти",
+      "en": "Spare Parts",
+      "zh": "配件"
+    }
+  }
+}

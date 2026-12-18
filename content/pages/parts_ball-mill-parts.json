@@ -1,0 +1,145 @@
+{
+  "rows": [
+    {
+      "image": "/assets/img/parts/ball-mill/futerovka.webp",
+      "title_ru": "Футеровочные плиты",
+      "title_en": "Liner plates",
+      "title_zh": "衬板",
+      "text_ru": "Защищает корпус и рабочие поверхности от абразивного износа. Делаем комплектами под вашу модель.",
+      "text_en": "Protects the shell and working surfaces from abrasive wear. Made in sets for your model.",
+      "text_zh": "保护筒体和工作表面免受磨料磨损。按您的型号成套制作。"
+    },
+    {
+      "image": "/assets/img/parts/ball-mill/ball.webp",
+      "title_ru": "Шар",
+      "title_en": "Ball",
+      "title_zh": "钢球",
+      "text_ru": "Стальные шары — это ключевая мелющая среда шаровой мельницы, измельчающая материал за счёт ударного и истирающего воздействия.",
+      "text_en": "Steel balls are the key grinding media in a ball mill that crush materials through impact and attrition.",
+      "text_zh": "钢球是球磨机中通过冲击与磨剥作用将物料粉碎的关键研磨介质。"
+    },
+    {
+      "image": "/assets/img/parts/ball-mill/sitovaya-plita.webp",
+      "title_ru": "Ситовые плиты",
+      "title_en": "Grate / screen plates",
+      "title_zh": "篦板",
+      "text_ru": "Решётка шаровой мельницы определяет крупность готового продукта.",
+      "text_en": "The ball mill grate determines the size of the finished product.",
+      "text_zh": "球磨机篦板决定成品粒度。"
+    },
+    {
+      "image": "/assets/img/parts/ball-mill/tsapfa.webp",
+      "title_ru": "Другие детали",
+      "title_en": "Other parts",
+      "title_zh": "其他配件",
+      "text_ru": "Рабочий орган шаровой мельницы.Подбираем размер, твёрдость и материал под ваш материал и тонкость помола.",
+      "text_en": "A working element of a ball mill. We select size, hardness and material for your material and grinding fineness.",
+      "text_zh": "球磨机的工作部件。根据您的物料和研磨细度选配尺寸、硬度和材质。"
+    }
+  ],
+  "seo": {
+    "title": {
+      "ru": "Детали шаровой мельницы — TverDEX",
+      "en": "Ball Mill Parts — TverDEX",
+      "zh": "球磨机配件 — TverDEX"
+    },
+    "description": {
+      "ru": "Детали шаровой мельницы: изготовление под заказ на собственном заводе, по чертежу, артикулу или фото.",
+      "en": "Ball mill parts: made to order at our own factory, from a drawing, part number or photo.",
+      "zh": "球磨机配件：自有工厂定制生产，依据图纸、编号或照片。"
+    }
+  },
+  "s1": {
+    "img1": "/assets/img/parts/ball-mill/hero.webp",
+    "t1": {
+      "ru": "Продукция",
+      "en": "Products",
+      "zh": "产品"
+    },
+    "t2": {
+      "ru": "Детали шаровой мельницы",
+      "en": "Ball mill parts",
+      "zh": "球磨机配件"
+    },
+    "t3": {
+      "ru": "Изготавливаем детали шаровых мельниц под заказ: по чертежу, артикулу или фотографии.",
+      "en": "We make ball mill parts to order: from a drawing, part number or photo.",
+      "zh": "我们按订单生产球磨机配件：依据图纸、编号或照片。"
+    }
+  },
+  "s2": {
+    "t1": {
+      "ru": "Особенности и преимущества",
+      "en": "Features and Advantages",
+      "zh": "特点与优势"
+    },
+    "t2": {
+      "ru": "Износостойкость при истирании:",
+      "en": "Wear resistance under abrasion:",
+      "zh": "抗磨蚀性能："
+    },
+    "t3": {
+      "ru": "Футеровку и плиты барабана подбираем под руду, крупность загрузки и режим работы мельницы.",
+      "en": "We select the liners and drum plates for the ore, feed size and mill operating mode.",
+      "zh": "根据矿石、给料粒度和磨机工况选配筒体衬板。"
+    },
+    "t4": {
+      "ru": "Точная геометрия:",
+      "en": "Precise geometry:",
+      "zh": "几何精度高："
+    },
+    "t5": {
+      "ru": "Зубчатый венец, шестерню и цапфу изготавливаем по чертежу или обмерам — для плавной работы привода.",
+      "en": "The ring gear, pinion and trunnion are made from a drawing or measurements — for smooth drive operation.",
+      "zh": "大齿圈、小齿轮和空心轴依据图纸或测绘制作——确保传动平稳。"
+    },
+    "t6": {
+      "ru": "Ровная работа мельницы:",
+      "en": "Smooth mill operation:",
+      "zh": "磨机运转平稳："
+    },
+    "t7": {
+      "ru": "Правильно подобранные детали помогают дольше сохранять стабильную работу барабана и привода.",
+      "en": "Properly selected parts help keep the drum and drive running stably for longer.",
+      "zh": "选配得当的配件有助于筒体和传动系统更长时间稳定运行。"
+    },
+    "t8": {
+      "ru": "Подбор:",
+      "en": "Selection:",
+      "zh": "选型："
+    },
+    "t9": {
+      "ru": "Нет чертежа —наши инженеры определят размеры.",
+      "en": "No drawing? Our engineers will determine the dimensions.",
+      "zh": "没有图纸？我们的工程师将确定尺寸。"
+    },
+    "t10": {
+      "ru": "Любые марки:",
+      "en": "Any brand:",
+      "zh": "适配任意品牌："
+    },
+    "t11": {
+      "ru": "Делаем детали шаровых мельниц разных производителей — достаточно модели, чертежа или фото.",
+      "en": "We make parts for ball mills of different manufacturers — a model, drawing or photo is enough.",
+      "zh": "可为不同厂家的球磨机制作配件——提供型号、图纸或照片即可。"
+    },
+    "t12": {
+      "ru": "Изготовление под заказ:",
+      "en": "Made to order:",
+      "zh": "定制生产："
+    },
+    "t13": {
+      "ru": "Одну деталь или серию — на собственном заводе, срок согласуем заранее.",
+      "en": "A single part or a series — at our own factory, with lead time agreed in advance.",
+      "zh": "单件或批量——在自有工厂生产，交期提前约定。"
+    },
+    "img1": "/assets/img/parts/ball-mill/main.webp"
+  },
+  "s3": {
+    "t1": {
+      "ru": "Запчасти",
+      "en": "Spare Parts",
+      "zh": "配件"
+    }
+  }
+}

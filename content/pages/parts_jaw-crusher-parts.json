@@ -1,0 +1,145 @@
+{
+  "rows": [
+    {
+      "image": "/assets/img/parts/jaw-crusher/plita-drobyaschaya.webp",
+      "title_ru": "Плита дробящая",
+      "title_en": "Crushing plate",
+      "title_zh": "破碎板",
+      "text_ru": "Основная износостойкая деталь камеры дробления. Изготавливаем под вашу модель дробилки и породу — по чертежу или фото.",
+      "text_en": "The main wear-resistant part of the crushing chamber. Made for your crusher model and rock — from a drawing or photo.",
+      "text_zh": "破碎腔的主要耐磨部件。按您的破碎机型号和岩石制作——依据图纸或照片。"
+    },
+    {
+      "image": "/assets/img/parts/jaw-crusher/plita-raspornaya.webp",
+      "title_ru": "Плита распорная",
+      "title_en": "Toggle plate",
+      "title_zh": "肘板",
+      "text_ru": "Передаёт усилие на подвижную щёку и защищает механизм дробилки от перегрузки. Делаем по размерам вашей дробилки.",
+      "text_en": "Transmits force to the movable jaw and protects the crusher mechanism from overload. Made to the dimensions of your crusher.",
+      "text_zh": "将力传递给动颚，并保护破碎机机构免受过载。按您的破碎机尺寸制作。"
+    },
+    {
+      "image": "/assets/img/parts/jaw-crusher/futerovka.webp",
+      "title_ru": "Футеровка",
+      "title_en": "Liner",
+      "title_zh": "衬板",
+      "text_ru": "Боковые футеровочные плиты (боковые брони) являются быстроизнашивающимися деталями щековой дробилки и служат для защиты боковых стенок камеры дробления.",
+      "text_en": "Side liner plates (side armors) are wear parts of a jaw crusher and protect the side walls of the crushing chamber.",
+      "text_zh": "侧衬板（侧护板）是颚式破碎机的易损件，用于保护破碎腔侧壁。"
+    },
+    {
+      "image": "/assets/img/parts/jaw-crusher/other.webp",
+      "title_ru": "Другие детали",
+      "title_en": "Other parts",
+      "title_zh": "其他配件",
+      "text_ru": "Другие детали.",
+      "text_en": "Other parts.",
+      "text_zh": "其他配件。"
+    }
+  ],
+  "seo": {
+    "title": {
+      "ru": "Детали щёковой дробилки — TverDEX",
+      "en": "Jaw Crusher Parts — TverDEX",
+      "zh": "颚式破碎机配件 — TverDEX"
+    },
+    "description": {
+      "ru": "Детали щёковой дробилки: изготовление под заказ на собственном заводе, по чертежу, артикулу или фото.",
+      "en": "Jaw crusher parts: made to order at our own factory, from a drawing, part number or photo.",
+      "zh": "颚式破碎机配件：自有工厂定制生产，依据图纸、编号或照片。"
+    }
+  },
+  "s1": {
+    "img1": "/assets/img/parts/jaw-crusher/hero.webp",
+    "t1": {
+      "ru": "Продукция",
+      "en": "Products",
+      "zh": "产品"
+    },
+    "t2": {
+      "ru": "Детали щёковой дробилки",
+      "en": "Jaw crusher parts",
+      "zh": "颚式破碎机配件"
+    },
+    "t3": {
+      "ru": "Изготавливаем детали щёковых дробилок под заказ: по чертежу, артикулу или фотографии.",
+      "en": "We make jaw crusher parts to order: from a drawing, part number or photo.",
+      "zh": "我们按订单生产颚式破碎机配件：依据图纸、编号或照片。"
+    }
+  },
+  "s2": {
+    "t1": {
+      "ru": "Особенности и преимущества",
+      "en": "Features and Advantages",
+      "zh": "特点与优势"
+    },
+    "t2": {
+      "ru": "Износостойкость под вашу породу:",
+      "en": "Wear resistance for your rock:",
+      "zh": "适配您岩石的耐磨性："
+    },
+    "t3": {
+      "ru": "Подбираем материал дробящих плит с учётом абразивности и ударных нагрузок — для гранита, известняка или руды.",
+      "en": "We select the material of the crushing plates taking abrasiveness and impact loads into account — for granite, limestone or ore.",
+      "zh": "根据磨蚀性和冲击载荷选择破碎板材料——适用于花岗岩、石灰石或矿石。"
+    },
+    "t4": {
+      "ru": "Точная посадка:",
+      "en": "Precise fit:",
+      "zh": "安装精准："
+    },
+    "t5": {
+      "ru": "Плиты, клинья и распорные детали делаем по чертежу или фото, чтобы они вставали без подгонки.",
+      "en": "Plates, wedges and toggle parts are made from a drawing or photo so that they fit without adjustment.",
+      "zh": "板件、楔块和肘板依据图纸或照片制作，安装无需修配。"
+    },
+    "t6": {
+      "ru": "Меньше простоев:",
+      "en": "Less downtime:",
+      "zh": "减少停机："
+    },
+    "t7": {
+      "ru": "Правильно подобранные материал и размер помогают дольше работать между заменами и реже останавливать дробилку.",
+      "en": "Properly selected material and size help you work longer between replacements and stop the crusher less often.",
+      "zh": "选配得当的材料和尺寸可延长更换间隔，减少破碎机停机。"
+    },
+    "t8": {
+      "ru": "Подбор:",
+      "en": "Selection:",
+      "zh": "选型："
+    },
+    "t9": {
+      "ru": "Нет чертежа —наши инженеры определят размеры.",
+      "en": "No drawing? Our engineers will determine the dimensions.",
+      "zh": "没有图纸？我们的工程师将确定尺寸。"
+    },
+    "t10": {
+      "ru": "Любые марки:",
+      "en": "Any brand:",
+      "zh": "适配任意品牌："
+    },
+    "t11": {
+      "ru": "Делаем детали щёковых дробилок разных производителей — достаточно модели, чертежа или фото.",
+      "en": "We make parts for jaw crushers of different manufacturers — a model, drawing or photo is enough.",
+      "zh": "可为不同厂家的颚式破碎机制作配件——提供型号、图纸或照片即可。"
+    },
+    "t12": {
+      "ru": "Изготовление под заказ:",
+      "en": "Made to order:",
+      "zh": "定制生产："
+    },
+    "t13": {
+      "ru": "Одну деталь или серию — на собственном заводе, срок согласуем заранее.",
+      "en": "A single part or a series — at our own factory, with lead time agreed in advance.",
+      "zh": "单件或批量——在自有工厂生产，交期提前约定。"
+    },
+    "img1": "/assets/img/parts/jaw-crusher/main.webp"
+  },
+  "s3": {
+    "t1": {
+      "ru": "Запчасти",
+      "en": "Spare Parts",
+      "zh": "配件"
+    }
+  }
+}

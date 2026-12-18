@@ -1,0 +1,174 @@
+{
+  "seo": {
+    "title": {
+      "ru": "О компании — TverDEX",
+      "en": "About Us — TverDEX",
+      "zh": "关于我们 — TverDEX"
+    },
+    "description": {
+      "ru": "TverDEX — собственный завод по производству запчастей для дробильного оборудования, выходящий на российский рынок.",
+      "en": "TverDEX is an in-house factory producing spare parts for crushing equipment, entering the Russian market.",
+      "zh": "TverDEX 是一家自有工厂，生产破碎设备配件，正在进入俄罗斯市场。"
+    }
+  },
+  "s1": {
+    "img1": "/assets/img/mainpg-hero/about.webp",
+    "t1": {
+      "ru": "Собственный завод запчастей для дробильного оборудования",
+      "en": "Our own factory of spare parts for crushing equipment",
+      "zh": "破碎设备配件自有工厂"
+    }
+  },
+  "s2": {
+    "t1": {
+      "ru": "Кто мы",
+      "en": "Who We Are",
+      "zh": "公司简介"
+    },
+    "t2": {
+      "ru": "Компания TverDEX специализируется на производстве износостойких литых деталей для горнодобывающей и дорожно-строительной техники. Основная продукция включает отливки из высокомарганцовистой и высокохромистой стали, детали для дробильного оборудования, а также изделия из углеродистой и легированной стали.",
+      "en": "TverDEX specializes in wear-resistant cast parts for mining and road-construction machinery. Main products include castings made of high-manganese and high-chromium steel, parts for crushing equipment, and products made of carbon and alloy steel.",
+      "zh": "TverDEX 专注于生产矿山和筑路机械用耐磨铸件。主要产品包括高锰钢和高铬钢铸件、破碎设备配件，以及碳钢和合金钢制品。"
+    },
+    "t3": {
+      "ru": "Производственная база TverDEX включает две производственные площадки общей площадью около 8,7 га. Общая площадь производственных помещений составляет 60 000 м². В компании работает более 350 сотрудников, в том числе свыше 80 технических специалистов и сотрудников управленческого персонала.",
+      "en": "TverDEX's production base includes two sites with a total area of about 8.7 ha. The total area of production buildings is 60,000 m². The company employs more than 350 people, including over 80 technical specialists and management staff.",
+      "zh": "TverDEX 的生产基地包括两个厂区，总占地面积约 8.7 公顷，生产厂房总面积 60,000 平方米。公司员工 350 多人，其中技术和管理人员 80 多人。"
+    },
+    "t4": {
+      "ru": "Компания оснащена современным оборудованием и использует три основные технологии литья: литьё в песчано-смоляные формы на жидком стекле, литьё по газифицируемым моделям и точное литьё по выплавляемым моделям. Продукция — износостойкие детали для горнодобывающего дробильного оборудования, переработки металлолома и дорожно-строительной техники. Основные материалы — высокомарганцовистая сталь, высокохромистый чугун и легированная сталь. Продукция поставляется в Европу, Центральную Азию и другие зарубежные рынки.",
+      "en": "The company is equipped with modern machinery and uses three main casting technologies: water-glass sand-resin mold casting, lost-foam casting and investment (lost-wax) casting. Products are wear-resistant parts for mining crushing equipment, scrap metal processing and road-construction machinery. The main materials are high-manganese steel, high-chromium cast iron and alloy steel. Products are supplied to Europe, Central Asia and other foreign markets.",
+      "zh": "公司配备先进设备，采用三种主要铸造工艺：水玻璃砂树脂型铸造、消失模铸造和熔模精密铸造。产品为矿山破碎设备、废钢处理和筑路机械用耐磨配件。主要材料为高锰钢、高铬铸铁和合金钢。产品销往欧洲、中亚及其他海外市场。"
+    }
+  },
+  "s3": {
+    "img1": "/assets/img/about/1.webp",
+    "t1": {
+      "ru": "Наш завод",
+      "en": "Our factory",
+      "zh": "我们的工厂"
+    },
+    "img2": "/assets/img/about/2.webp",
+    "t2": {
+      "ru": "Производственный цех",
+      "en": "Production workshop",
+      "zh": "生产车间"
+    },
+    "img3": "/assets/img/about/3.webp",
+    "t3": {
+      "ru": "Рабочие и инженеры",
+      "en": "Workers and engineers",
+      "zh": "工人和工程师"
+    },
+    "img4": "/assets/img/about/4.webp",
+    "t4": {
+      "ru": "Готовая продукция",
+      "en": "Finished products",
+      "zh": "成品"
+    }
+  },
+  "s4": {
+    "t1": {
+      "ru": "Компания в цифрах",
+      "en": "The Company in Numbers",
+      "zh": "数字看公司"
+    },
+    "t2": {
+      "ru": "350+",
+      "en": "",
+      "zh": ""
+    },
+    "t3": {
+      "ru": "Сотрудников",
+      "en": "Employees",
+      "zh": "员工"
+    },
+    "t4": {
+      "ru": "20 тонн",
+      "en": "20 tons",
+      "zh": "20 吨"
+    },
+    "t5": {
+      "ru": "Максимальный вес отливки",
+      "en": "Maximum casting weight",
+      "zh": "铸件最大重量"
+    },
+    "t6": {
+      "ru": "60 000 м²",
+      "en": "60,000 m²",
+      "zh": "60,000 平方米"
+    },
+    "t7": {
+      "ru": "Общая площадь производственных цехов",
+      "en": "Total area of production workshops",
+      "zh": "生产车间总面积"
+    },
+    "t8": {
+      "ru": "80+",
+      "en": "",
+      "zh": ""
+    },
+    "t9": {
+      "ru": "Технических специалистов и руководителей",
+      "en": "Technical specialists and managers",
+      "zh": "技术人员和管理人员"
+    }
+  },
+  "s5": {
+    "t1": {
+      "ru": "Ценности",
+      "en": "Values",
+      "zh": "价值观"
+    },
+    "t2": {
+      "ru": "Что важно для нас в работе",
+      "en": "What matters to us in working with market",
+      "zh": "我们在开拓市场时所重视的"
+    },
+    "t3": {
+      "ru": "Прозрачность",
+      "en": "Transparency",
+      "zh": "透明"
+    },
+    "t4": {
+      "ru": "Реальные цены завода, понятные сроки, доставка товаров",
+      "en": "Real factory prices, clear lead times,goods delivery.",
+      "zh": "工厂真实价格、明确交期、货物交付。"
+    },
+    "t5": {
+      "ru": "Соблюдение сроков поставки",
+      "en": "Meeting Delivery Deadlines",
+      "zh": "按时交货"
+    },
+    "t6": {
+      "ru": "Мы понимаем насколько невыгоден простой оборудования, поэтому мы предлагаем четкие сроки.",
+      "en": "We understand how costly equipment downtime is, so we offer clear lead times.",
+      "zh": "我们深知设备停机的损失，因此承诺明确的交付周期。"
+    },
+    "t7": {
+      "ru": "Точность под заказ",
+      "en": "Made-to-Order Precision",
+      "zh": "定制精度"
+    },
+    "t8": {
+      "ru": "Изготавливаем запчасти по индивидуальному заказу под требования клиента и конкретный тип дробления.",
+      "en": "We make spare parts to individual order, to the customer's requirements and the specific type of crushing.",
+      "zh": "我们按客户的具体要求和破碎类型，定制生产配件。"
+    },
+    "t9": {
+      "ru": "Инженерная поддержка",
+      "en": "Engineering Support",
+      "zh": "工程技术支持"
+    },
+    "t10": {
+      "ru": "Помогаем подобрать нужные запчасти под конкретную модель и задачу. Специальные детали также можем изготовить по чертежам или результатам обмеров.",
+      "en": "We help select the right spare parts for your specific model and task. Special parts can also be made from drawings or measurement results.",
+      "zh": "我们协助为您的具体型号和工况选择合适的配件。特殊配件也可依据图纸或测绘结果制作。"
+    },
+    "t11": {
+      "ru": "Все наши преимущества →",
+      "en": "All our advantages →",
+      "zh": "查看全部优势 →"
+    }
+  }
+}

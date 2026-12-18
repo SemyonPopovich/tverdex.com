@@ -1,0 +1,145 @@
+{
+  "rows": [
+    {
+      "image": "/assets/img/parts/impact-crusher/molotki.webp",
+      "title_ru": "Било",
+      "title_en": "blow bar",
+      "title_zh": "板锤",
+      "text_ru": "Ударный элемент ротора, который дробит материал. Подбираем форму и материал под вашу породу.",
+      "text_en": "The impact element of the rotor that crushes the material. We select shape and material for your rock.",
+      "text_zh": "转子的冲击部件，用于破碎物料。根据您的岩石选配形状和材质。"
+    },
+    {
+      "image": "/assets/img/parts/impact-crusher/plita-otrazhatelnaya.webp",
+      "title_ru": "Плита отражательная",
+      "title_en": "Impact plate",
+      "title_zh": "反击板",
+      "text_ru": "Отражает куски материала обратно в зону дробления. Изготавливаем под вашу модель.",
+      "text_en": "Deflects pieces of material back into the crushing zone. Made for your model.",
+      "text_zh": "将物料块反弹回破碎区。按您的型号制作。"
+    },
+    {
+      "image": "/assets/img/parts/impact-crusher/side-liner.webp",
+      "title_ru": "Боковая футеровка",
+      "title_en": "Side liner",
+      "title_zh": "侧衬板",
+      "text_ru": "Защищает боковые стенки камеры дробления от износа. Изготавливаем по чертежу или фото изношенной детали.",
+      "text_en": "Protects the side walls of the crushing chamber from wear. Made from a drawing or a photo of the worn part.",
+      "text_zh": "保护破碎腔侧壁免受磨损。依据图纸或磨损配件照片制作。"
+    },
+    {
+      "image": "/assets/img/parts/impact-crusher/other.webp",
+      "title_ru": "Другие детали",
+      "title_en": "Other parts",
+      "title_zh": "其他配件",
+      "text_ru": "Другие детали.",
+      "text_en": "Other parts.",
+      "text_zh": "其他配件。"
+    }
+  ],
+  "seo": {
+    "title": {
+      "ru": "Детали роторной дробилки — TverDEX",
+      "en": "Rotary (Impact) Crusher Parts — TverDEX",
+      "zh": "反击式破碎机配件 — TverDEX"
+    },
+    "description": {
+      "ru": "Детали роторной дробилки: изготовление под заказ на собственном заводе, по чертежу, артикулу или фото.",
+      "en": "Rotary (impact) crusher parts: made to order at our own factory, from a drawing, part number or photo.",
+      "zh": "反击式破碎机配件：自有工厂定制生产，依据图纸、编号或照片。"
+    }
+  },
+  "s1": {
+    "img1": "/assets/img/parts/impact-crusher/hero.webp",
+    "t1": {
+      "ru": "Продукция",
+      "en": "Products",
+      "zh": "产品"
+    },
+    "t2": {
+      "ru": "Детали роторной дробилки",
+      "en": "Rotary (impact) crusher parts",
+      "zh": "反击式破碎机配件"
+    },
+    "t3": {
+      "ru": "Изготавливаем детали роторных дробилок под заказ: по чертежу, артикулу или фотографии.",
+      "en": "We make rotary (impact) crusher parts to order: from a drawing, part number or photo.",
+      "zh": "我们按订单生产反击式破碎机配件：依据图纸、编号或照片。"
+    }
+  },
+  "s2": {
+    "t1": {
+      "ru": "Особенности и преимущества",
+      "en": "Features and Advantages",
+      "zh": "特点与优势"
+    },
+    "t2": {
+      "ru": "Прочность под удар:",
+      "en": "Impact strength:",
+      "zh": "抗冲击强度："
+    },
+    "t3": {
+      "ru": "Била и отражательные плиты подбираем по материалу и нагрузкам — для известняка, бетона, щебня.",
+      "en": "We select blow bars and impact plates by material and loads — for limestone, concrete, crushed stone.",
+      "zh": "根据物料和载荷选配板锤和反击板——适用于石灰石、混凝土、碎石。"
+    },
+    "t4": {
+      "ru": "Надёжное крепление:",
+      "en": "Reliable fastening:",
+      "zh": "紧固可靠："
+    },
+    "t5": {
+      "ru": "Бронеболты, клинья и торцевые плиты делаем по чертежу или фото, чтобы они держались при ударных нагрузках.",
+      "en": "Armor bolts, wedges and end plates are made from a drawing or photo so that they hold under impact loads.",
+      "zh": "护板螺栓、楔块和端板依据图纸或照片制作，确保在冲击载荷下牢固不松。"
+    },
+    "t6": {
+      "ru": "Меньше остановок:",
+      "en": "Fewer stops:",
+      "zh": "减少停机："
+    },
+    "t7": {
+      "ru": "Правильные размеры и материал помогают реже менять быстроизнашиваемые детали ротора.",
+      "en": "The right dimensions and material mean less frequent replacement of rotor wear parts.",
+      "zh": "合适的尺寸和材料可减少转子易损件的更换频率。"
+    },
+    "t8": {
+      "ru": "Подбор:",
+      "en": "Selection:",
+      "zh": "选型："
+    },
+    "t9": {
+      "ru": "Нет чертежа —наши инженеры определят размеры.",
+      "en": "No drawing? Our engineers will determine the dimensions.",
+      "zh": "没有图纸？我们的工程师将确定尺寸。"
+    },
+    "t10": {
+      "ru": "Любые марки:",
+      "en": "Any brand:",
+      "zh": "适配任意品牌："
+    },
+    "t11": {
+      "ru": "Делаем детали роторных дробилок разных производителей — достаточно модели, чертежа или фото.",
+      "en": "We make parts for rotary crushers of different manufacturers — a model, drawing or photo is enough.",
+      "zh": "可为不同厂家的反击式破碎机制作配件——提供型号、图纸或照片即可。"
+    },
+    "t12": {
+      "ru": "Изготовление под заказ:",
+      "en": "Made to order:",
+      "zh": "定制生产："
+    },
+    "t13": {
+      "ru": "Одну деталь или серию — на собственном заводе, срок согласуем заранее.",
+      "en": "A single part or a series — at our own factory, with lead time agreed in advance.",
+      "zh": "单件或批量——在自有工厂生产，交期提前约定。"
+    },
+    "img1": "/assets/img/parts/impact-crusher/main.webp"
+  },
+  "s3": {
+    "t1": {
+      "ru": "Запчасти",
+      "en": "Spare Parts",
+      "zh": "配件"
+    }
+  }
+}

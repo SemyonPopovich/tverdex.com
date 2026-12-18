@@ -1,0 +1,223 @@
+{
+  "seo": {
+    "title": {
+      "ru": "Ключевые технологии — TverDEX",
+      "en": "Key Technologies — TverDEX",
+      "zh": "核心技术 — TverDEX"
+    },
+    "description": {
+      "ru": "Технология композитного сплава TverDEX: закладка высокотвердых сплавных стержней в зонах износа увеличивает срок службы запчастей для дробилок.",
+      "en": "TverDEX composite alloy technology: embedding high-hardness alloy rods in wear zones extends the service life of crusher spare parts.",
+      "zh": "TverDEX 复合合金技术：在磨损部位嵌入高硬度合金棒，延长破碎机配件的使用寿命。"
+    }
+  },
+  "s1": {
+    "img1": "/assets/img/mainpg-hero/technology.webp",
+    "t1": {
+      "ru": "Инновационная технология композитного сплава",
+      "en": "Innovative composite alloy technology",
+      "zh": "创新复合合金技术"
+    }
+  },
+  "s2": {
+    "img1": "/assets/img/technology/rods.webp",
+    "t1": {
+      "ru": "Инновационная",
+      "en": "Innovative",
+      "zh": "创新"
+    },
+    "t2": {
+      "ru": "композитная отливка",
+      "en": "composite casting",
+      "zh": "复合铸件"
+    },
+    "t3": {
+      "ru": "В зависимости от различных материалов, дробилок, конструктивных особенностей и зон износа выбираются различные материалы и структуры для их композиционного соединения.",
+      "en": "Depending on the materials, crushers, design features and wear zones, different materials and structures are chosen for their composite bonding.",
+      "zh": "根据不同材料、破碎机类型、结构特点和磨损部位，选用不同的材料和结构进行复合结合。"
+    },
+    "img2": "/assets/img/technology/casting.webp",
+    "t4": {
+      "ru": "Увеличенный",
+      "en": "Extended",
+      "zh": "更长的"
+    },
+    "t5": {
+      "ru": "срок службы",
+      "en": "service life",
+      "zh": "使用寿命"
+    },
+    "t6": {
+      "ru": "Для широко применяемых дробилок различных типов (конусных, щековых, роторных, молотковых, валковых и др.) в качестве базового материала по-прежнему используется легированная сверхвысокомарганцевая сталь и высокохромистый чугун.",
+      "en": "For widely used crushers of various types (cone, jaw, impact, hammer, roller, etc.), alloyed ultra-high-manganese steel is still used as the base material and high-Cr cast iron.",
+      "zh": "对于各类常用破碎机（圆锥式、颚式、反击式、锤式、辊式等），基体材料仍采用合金化超高锰钢和高铬铸铁。"
+    },
+    "img3": "/assets/img/technology/crusher.webp",
+    "t7": {
+      "ru": "Снижение затрат",
+      "en": "Lower costs",
+      "zh": "降低成本"
+    },
+    "t8": {
+      "ru": "и повышение эффективности",
+      "en": "and higher efficiency",
+      "zh": "提高效率"
+    },
+    "t9": {
+      "ru": "Наша технология является комплексной и зрелой, обеспечивает масштабное производство, а себестоимость производства контролируема. В основе — более высокая прочность, износостойкость и вязкость, а также лучшее соотношение цены и качества.",
+      "en": "Our technology is comprehensive and mature, supports large-scale production, and keeps production costs under control. The product also combines higher strength and wear resistance with greater toughness and better cost-effectiveness.",
+      "zh": "我们的技术全面且成熟，能够实现规模化生产。同时，产品在具备更高坚固性和耐磨性的基础上，韧性也更强，并具有更高的性价比"
+    }
+  },
+  "s3": {
+    "t1": {
+      "ru": "Продукция из сплавных стержней",
+      "en": "Alloy rod products",
+      "zh": "添加合金棒的产品"
+    },
+    "t2": {
+      "ru": "Сравнение: разница, которую вы видите",
+      "en": "Comparison: the difference you can see",
+      "zh": "对比：差异一目了然"
+    },
+    "t3": {
+      "ru": "Детали, упрочнённые сплавными стержнями, способны продлить срок службы.",
+      "en": "Parts reinforced with alloy rods can last longer.",
+      "zh": "采用合金棒强化的配件可延长使用寿命。"
+    },
+    "img1": "/assets/img/technology/old.webp",
+    "img2": "/assets/img/technology/old2.webp",
+    "t4": {
+      "ru": "Традиционный материал",
+      "en": "Traditional material",
+      "zh": "传统材料"
+    },
+    "t5": {
+      "ru": "Традиционные материалы для изготовления деталей на заказ",
+      "en": "Traditional materials for made-to-order parts",
+      "zh": "用于定制配件的传统材料"
+    },
+    "t6": {
+      "ru": "Твёрдые и износостойкие",
+      "en": "Hard and wear-resistant",
+      "zh": "硬度高、耐磨"
+    },
+    "t7": {
+      "ru": "Возможна индивидуализированная подборка материала по требованиям заказчика",
+      "en": "Material can be individually selected to the customer's requirements",
+      "zh": "可根据客户要求个性化选材"
+    },
+    "img3": "/assets/img/technology/new.webp",
+    "img4": "/assets/img/technology/new2.webp",
+    "t8": {
+      "ru": "Новый продукт с легированными стержнями",
+      "en": "New product with alloy rods",
+      "zh": "带合金棒的新产品"
+    },
+    "t9": {
+      "ru": "Редкая замена и меньше простоев",
+      "en": "Less frequent replacement and less downtime",
+      "zh": "更换更少，停机更少"
+    },
+    "t10": {
+      "ru": "Более твёрдые и износостойкие",
+      "en": "Harder and more wear-resistant",
+      "zh": "更硬、更耐磨"
+    },
+    "t11": {
+      "ru": "Возможность индивидуального изготовления различных типов деталей, что способствует снижению общих затрат.",
+      "en": "Various types of parts can be made individually, which helps reduce overall costs.",
+      "zh": "可按需单独制造各类配件，有助于降低总体成本。"
+    },
+    "t12": {
+      "ru": "Продукция с добавлением керамики",
+      "en": "Ceramic-enhanced products",
+      "zh": "添加陶瓷的产品"
+    },
+    "t13": {
+      "ru": "Широкий диапазон применения и длительный срок службы",
+      "en": "Wide range of applications, long service life",
+      "zh": "应用范围广，使用寿命长"
+    },
+    "img5": "/assets/img/technology/old3.webp",
+    "img6": "/assets/img/technology/old4.webp",
+    "t14": {
+      "ru": "Отливка из керамического композиционного материала",
+      "en": "Ceramic composite casting",
+      "zh": "陶瓷复合材料铸件"
+    },
+    "t15": {
+      "ru": "Мы обладаем технологией керамических композитов.",
+      "en": "We possess ceramic composite technology.",
+      "zh": "我们具备生产陶瓷复合铸件技术"
+    },
+    "t16": {
+      "ru": "Керамика добавляется к традиционным материалам.",
+      "en": "Ceramic is added to the traditional material",
+      "zh": "在传统材质基础上添加陶瓷"
+    },
+    "t17": {
+      "ru": "Возможна индивидуализированная подборка материала по требованиям заказчика",
+      "en": "Material can be individually selected to the customer's requirements",
+      "zh": "可根据客户要求个性化选材"
+    },
+    "img7": "/assets/img/technology/old5.webp",
+    "img8": "/assets/img/technology/old6.webp",
+    "t18": {
+      "ru": "Фотографии с мест применения",
+      "en": "Photos of on-site applications",
+      "zh": "施工现场使用后照片"
+    },
+    "t19": {
+      "ru": "Применение: била, отбойные плиты, молотки, футеровочные плиты / бронеплиты, импеллер / метатель, кольцевые защитные плиты / окружная защитная футеровка, мелющие / размольные ролики.",
+      "en": "Applications: blow bars, impact plates, hammers, liner plates / wear liners, impellers / throwers, circumferential guard plates / circumferential wear liners, grinding rollers / mill rollers.",
+      "zh": "应用：板锤、反击板、锤头、耐磨衬板、抛料头、周向耐磨衬板、磨辊等"
+    },
+    "t20": {
+      "ru": "Хорошая обратная связь от клиентов",
+      "en": "Good customer feedback",
+      "zh": "延长配件的使用寿命，有良好的客户反馈"
+    },
+    "t21": {
+      "ru": "Эффективно продлевает срок службы.",
+      "en": "Effectively extends the service life.",
+      "zh": "有效延长了使用时间"
+    }
+  },
+  "s4": {
+    "t1": {
+      "ru": "Ключевые этапы",
+      "en": "Key stages",
+      "zh": "关键工序"
+    },
+    "t2": {
+      "ru": "и материалы",
+      "en": "and materials",
+      "zh": "与材料"
+    },
+    "img1": "/assets/img/technology/step1.webp",
+    "t3": {
+      "ru": "Высокопрочные сплавные стержни",
+      "en": "High-strength alloy rods",
+      "zh": "高强度合金棒"
+    },
+    "img2": "/assets/img/technology/step2.webp",
+    "t4": {
+      "ru": "Процесс горячей запрессовки",
+      "en": "Hot shrink-fitting process",
+      "zh": "我公司的热镶嵌入工艺"
+    },
+    "img3": "/assets/img/technology/step3.webp",
+    "t5": {
+      "ru": "Готовая деталь",
+      "en": "Finished part",
+      "zh": "成品配件"
+    },
+    "img4": "/assets/img/technology/step4.webp",
+    "t6": {
+      "ru": "Надежная защита от износа",
+      "en": "Reliable wear protection",
+      "zh": "可靠的耐磨防护"
+    }
+  }
+}

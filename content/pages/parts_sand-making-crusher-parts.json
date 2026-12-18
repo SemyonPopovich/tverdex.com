@@ -1,0 +1,154 @@
+{
+  "rows": [
+    {
+      "image": "/assets/img/parts/sand-making-crusher/conus.webp",
+      "title_ru": "Распределительный конус",
+      "title_en": "Distribution cone",
+      "title_zh": "分料锥",
+      "text_ru": "Ключевой быстроизнашивающийся элемент ротора VSI-дробилки, устанавливается сверху или в центре ротора.",
+      "text_en": "A key wear element of the VSI crusher rotor, installed on top or in the centre of the rotor.",
+      "text_zh": "VSI 破碎机转子的关键易损件，安装在转子顶部或中心。"
+    },
+    {
+      "image": "/assets/img/parts/sand-making-crusher/bilo.webp",
+      "title_ru": "Било",
+      "title_en": "blow bar",
+      "title_zh": "板锤",
+      "text_ru": "Служит для приёма материала, выбрасываемого рабочим колесом с высокой скоростью, и обеспечивает дальнейшее дробление материала при ударе.",
+      "text_en": "Receives the material thrown out by the impeller at high speed and provides further crushing on impact.",
+      "text_zh": "承接叶轮高速抛出的物料，并在撞击中使物料进一步破碎。"
+    },
+    {
+      "image": "/assets/img/parts/sand-making-crusher/plastina.webp",
+      "title_ru": "Верхние/нижние пластины",
+      "title_en": "Upper/lower plates",
+      "title_zh": "上/下护板",
+      "text_ru": "Обеспечивает направление материала в разгрузочные каналы.",
+      "text_en": "Directs the material into the discharge channels.",
+      "text_zh": "引导物料进入排料通道。"
+    },
+    {
+      "image": "/assets/img/parts/sand-making-crusher/plita-futerovochnaya.webp",
+      "title_ru": "Футеровочные плиты",
+      "title_en": "Liner plates",
+      "title_zh": "衬板",
+      "text_ru": "Футеровочные плиты защищают корпус и рабочие поверхности от абразивного износа. Изготавливаем под вашу модель.",
+      "text_en": "Liner plates protect the shell and working surfaces from abrasive wear. Made for your model.",
+      "text_zh": "衬板保护机体和工作表面免受磨料磨损。按您的型号制作。"
+    },
+    {
+      "image": "/assets/img/parts/sand-making-crusher/segment.webp",
+      "title_ru": "Разгонное ребро",
+      "title_en": "Rotor tip",
+      "title_zh": "抛料头",
+      "text_ru": "Разгонное ребро — ключевой быстроизнашивающийся элемент для дробления «камень о камень» или «камень о металл»",
+      "text_en": "The rotor tip is a key wear part for rock-on-rock or rock-on-anvil crushing.",
+      "text_zh": "抛料头是石打石或石打铁破碎的关键耐磨件"
+    }
+  ],
+  "seo": {
+    "title": {
+      "ru": "Детали дробилки для производства песка — TverDEX",
+      "en": "Sand-Making Crusher Parts — TverDEX",
+      "zh": "制砂机配件 — TverDEX"
+    },
+    "description": {
+      "ru": "Детали дробилки для производства песка: изготовление под заказ на собственном заводе, по чертежу, артикулу или фото.",
+      "en": "Sand-making crusher parts: made to order at our own factory, from a drawing, part number or photo.",
+      "zh": "制砂机配件：自有工厂定制生产，依据图纸、编号或照片。"
+    }
+  },
+  "s1": {
+    "img1": "/assets/img/parts/sand-making-crusher/hero.webp",
+    "t1": {
+      "ru": "Продукция",
+      "en": "Products",
+      "zh": "产品"
+    },
+    "t2": {
+      "ru": "Детали дробилки для производства песка",
+      "en": "Sand-making crusher parts",
+      "zh": "制砂机配件"
+    },
+    "t3": {
+      "ru": "Изготавливаем детали дробилок для производства песка под заказ: по чертежу, артикулу или фотографии.",
+      "en": "We make sand-making crusher parts to order: from a drawing, part number or photo.",
+      "zh": "我们按订单生产制砂机配件：依据图纸、编号或照片。"
+    }
+  },
+  "s2": {
+    "t1": {
+      "ru": "Особенности и преимущества",
+      "en": "Features and Advantages",
+      "zh": "特点与优势"
+    },
+    "t2": {
+      "ru": "Износостойкость на высоких скоростях:",
+      "en": "Wear resistance at high speeds:",
+      "zh": "高速下的耐磨性："
+    },
+    "t3": {
+      "ru": "Футеровку и детали ротора подбираем под абразивность сырья — они постоянно работают в потоке материала.",
+      "en": "We select liners and rotor parts for the abrasiveness of the raw material — they work constantly in the material flow.",
+      "zh": "根据物料的磨蚀性选配衬板和转子部件——它们始终处于物料流中。"
+    },
+    "t4": {
+      "ru": "Точность и баланс:",
+      "en": "Accuracy and balance:",
+      "zh": "精度与平衡："
+    },
+    "t5": {
+      "ru": "Диски и другие детали ротора делаем по чертежу или фото с точными размерами — это важно для равномерной работы.",
+      "en": "Discs and other rotor parts are made from a drawing or photo with exact dimensions — this is important for smooth operation.",
+      "zh": "圆盘及其他转子部件依据图纸或照片按精确尺寸制作——这对平稳运转至关重要。"
+    },
+    "t6": {
+      "ru": "Стабильный выход песка:",
+      "en": "Stable sand output:",
+      "zh": "出砂稳定："
+    },
+    "t7": {
+      "ru": "Правильно подобранные детали помогают дольше сохранять нужную фракцию продукта.",
+      "en": "Properly selected parts help maintain the required product fraction for longer.",
+      "zh": "选配得当的配件有助于更长时间保持所需的产品粒级。"
+    },
+    "t8": {
+      "ru": "Подбор:",
+      "en": "Selection:",
+      "zh": "选型："
+    },
+    "t9": {
+      "ru": "Нет чертежа —наши инженеры определят размеры.",
+      "en": "No drawing? Our engineers will determine the dimensions.",
+      "zh": "没有图纸？我们的工程师将确定尺寸。"
+    },
+    "t10": {
+      "ru": "Любые марки:",
+      "en": "Any brand:",
+      "zh": "适配任意品牌："
+    },
+    "t11": {
+      "ru": "Делаем детали дробилок для производства песка разных производителей — достаточно модели, чертежа или фото.",
+      "en": "We make parts for sand-making crushers of different manufacturers — a model, drawing or photo is enough.",
+      "zh": "可为不同厂家的制砂机制作配件——提供型号、图纸或照片即可。"
+    },
+    "t12": {
+      "ru": "Изготовление под заказ:",
+      "en": "Made to order:",
+      "zh": "定制生产："
+    },
+    "t13": {
+      "ru": "Одну деталь или серию — на собственном заводе, срок согласуем заранее.",
+      "en": "A single part or a series — at our own factory, with lead time agreed in advance.",
+      "zh": "单件或批量——在自有工厂生产，交期提前约定。"
+    },
+    "img1": "/assets/img/parts/sand-making-crusher/main.webp"
+  },
+  "s3": {
+    "t1": {
+      "ru": "Запчасти",
+      "en": "Spare Parts",
+      "zh": "配件"
+    }
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "rows": [
+    {
+      "image": "/assets/img/parts/double-roller-crusher/bandage.webp",
+      "title_ru": "Бандажи валков",
+      "title_en": "Roll tires",
+      "title_zh": "辊皮",
+      "text_ru": "Сменный износостойкий сегмент поверхности рабочего валка. Изготавливаем под диаметр вашего ролика.",
+      "text_en": "Replaceable wear-resistant segment of the working roll surface. Made to the diameter of your roller.",
+      "text_zh": "工作辊表面的可更换耐磨辊皮。按您的辊子直径制作。"
+    },
+    {
+      "image": "/assets/img/parts/double-roller-crusher/rolik.webp",
+      "title_ru": "Другие детали",
+      "title_en": "Other parts",
+      "title_zh": "其他配件",
+      "text_ru": "Подбираем размеры и материал под вашу технику.",
+      "text_en": "We select dimensions and material for your equipment.",
+      "text_zh": "根据您的设备选配尺寸和材料。"
+    }
+  ],
+  "seo": {
+    "title": {
+      "ru": "Детали для двухвалковых дробилок — TverDEX",
+      "en": "Double-Roller Crusher Parts — TverDEX",
+      "zh": "双辊破碎机配件 — TverDEX"
+    },
+    "description": {
+      "ru": "Детали для двухвалковых дробилок: изготовление под заказ на собственном заводе, по чертежу, артикулу или фото.",
+      "en": "Double-roller crusher parts: made to order at our own factory, from a drawing, part number or photo.",
+      "zh": "双辊破碎机配件：自有工厂定制生产，依据图纸、编号或照片。"
+    }
+  },
+  "s1": {
+    "img1": "/assets/img/parts/double-roller-crusher/hero.webp",
+    "t1": {
+      "ru": "Продукция",
+      "en": "Products",
+      "zh": "产品"
+    },
+    "t2": {
+      "ru": "Детали для двухвалковых дробилок",
+      "en": "Double-roller crusher parts",
+      "zh": "双辊破碎机配件"
+    },
+    "t3": {
+      "ru": "Изготавливаем детали двухвалковых дробилок под заказ: по чертежу, артикулу или фотографии.",
+      "en": "We make double-roller crusher parts to order: from a drawing, part number or photo.",
+      "zh": "我们按订单生产双辊破碎机配件：依据图纸、编号或照片。"
+    }
+  },
+  "s2": {
+    "t1": {
+      "ru": "Особенности и преимущества",
+      "en": "Features and Advantages",
+      "zh": "特点与优势"
+    },
+    "t2": {
+      "ru": "Износостойкость при раздавливании:",
+      "en": "Wear resistance under crushing:",
+      "zh": "抗挤压磨损："
+    },
+    "t3": {
+      "ru": "Секторы и ролики подбираем под материал и нагрузки — они работают на сжатие и истирание.",
+      "en": "We select segments and rollers for the material and loads — they work in compression and abrasion.",
+      "zh": "根据物料和载荷选配辊皮和辊子——它们承受挤压和磨蚀。"
+    },
+    "t4": {
+      "ru": "Точная посадка:",
+      "en": "Precise fit:",
+      "zh": "安装精准："
+    },
+    "t5": {
+      "ru": "Секторы, валы и втулки делаем по чертежу или фото, чтобы они садились без подгонки.",
+      "en": "Segments, shafts and bushings are made from a drawing or photo so that they fit without adjustment.",
+      "zh": "辊皮、轴和衬套依据图纸或照片制作，安装无需修配。"
+    },
+    "t6": {
+      "ru": "Равномерный износ:",
+      "en": "Even wear:",
+      "zh": "磨损均匀："
+    },
+    "t7": {
+      "ru": "Правильные размеры и материал помогают добиться более равномерного износа рабочих поверхностей.",
+      "en": "The right dimensions and material help achieve more even wear of working surfaces.",
+      "zh": "合适的尺寸和材料有助于使工作表面磨损更均匀。"
+    },
+    "t8": {
+      "ru": "Подбор:",
+      "en": "Selection:",
+      "zh": "选型："
+    },
+    "t9": {
+      "ru": "Нет чертежа —наши инженеры определят размеры.",
+      "en": "No drawing? Our engineers will determine the dimensions.",
+      "zh": "没有图纸？我们的工程师将确定尺寸。"
+    },
+    "t10": {
+      "ru": "Любые марки:",
+      "en": "Any brand:",
+      "zh": "适配任意品牌："
+    },
+    "t11": {
+      "ru": "Делаем детали двухвалковых дробилок разных производителей — достаточно модели, чертежа или фото.",
+      "en": "We make parts for double-roller crushers of different manufacturers — a model, drawing or photo is enough.",
+      "zh": "可为不同厂家的双辊破碎机制作配件——提供型号、图纸或照片即可。"
+    },
+    "t12": {
+      "ru": "Изготовление под заказ:",
+      "en": "Made to order:",
+      "zh": "定制生产："
+    },
+    "t13": {
+      "ru": "Одну деталь или серию — на собственном заводе, срок согласуем заранее.",
+      "en": "A single part or a series — at our own factory, with lead time agreed in advance.",
+      "zh": "单件或批量——在自有工厂生产，交期提前约定。"
+    },
+    "img1": "/assets/img/parts/double-roller-crusher/main.webp"
+  },
+  "s3": {
+    "t1": {
+      "ru": "Запчасти",
+      "en": "Spare Parts",
+      "zh": "配件"
+    }
+  }
+}

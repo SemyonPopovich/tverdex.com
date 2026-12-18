@@ -1,0 +1,22 @@
+{
+  "seo": {
+    "title": {
+      "ru": "Новости — TverDEX",
+      "en": "News — TverDEX",
+      "zh": "新闻 — TverDEX"
+    },
+    "description": {
+      "ru": "Новости компании TverDEX: выход на российский рынок, расширение каталога запчастей, участие в выставках.",
+      "en": "TverDEX company news: entering the Russian market, catalog expansion, exhibition participation.",
+      "zh": "TverDEX 公司新闻：进入俄罗斯市场、目录扩充、参加展会。"
+    }
+  },
+  "s1": {
+    "img1": "/assets/img/mainpg-hero/news.webp",
+    "t1": {
+      "ru": "Новости компании TverDEX",
+      "en": "TverDEX company news",
+      "zh": "TverDEX 公司新闻"
+    }
+  }
+}

@@ -1,0 +1,154 @@
+{
+  "rows": [
+    {
+      "image": "/assets/img/parts/hammer-crusher/molotok.webp",
+      "title_ru": "Молоток",
+      "title_en": "Hammer",
+      "title_zh": "锤头",
+      "text_ru": "Рабочий орган молотковой дробилки, наносит удары по материалу и измельчает его. Подбираем вес, форму и материал под ваш материал.",
+      "text_en": "The working element of a hammer crusher, striking and breaking the material. We select weight, shape and material for your material.",
+      "text_zh": "锤式破碎机的工作部件，通过冲击破碎物料。根据您的物料选配重量、形状和材质。"
+    },
+    {
+      "image": "/assets/img/parts/hammer-crusher/nakladki.webp",
+      "title_ru": "Накладки",
+      "title_en": "Liners / cover plates",
+      "title_zh": "护板",
+      "text_ru": "Защищать оборудование от износа.",
+      "text_en": "Protect equipment from wear.",
+      "text_zh": "保护设备，防止设备磨损"
+    },
+    {
+      "image": "/assets/img/parts/hammer-crusher/plita-sitovaya.webp",
+      "title_ru": "Ситовая плита",
+      "title_en": "Screen plate",
+      "title_zh": "筛板",
+      "text_ru": "Определяет крупность готового продукта. Делаем с нужным размером отверстий.",
+      "text_en": "Determines the fineness of the finished product. We make it with the required hole size.",
+      "text_zh": "决定成品粒度，按所需筛孔尺寸加工制作。"
+    },
+    {
+      "image": "/assets/img/parts/hammer-crusher/kolosniki.webp",
+      "title_ru": "Колосники",
+      "title_en": "Grate bars",
+      "title_zh": "篦条",
+      "text_ru": "За счёт размеров и расположения колосниковых щелей влияет на эффективность выхода материала из камеры дробления и является ключевым быстроизнашивающимся элементом.",
+      "text_en": "Through the size and arrangement of the grate slots, it affects the efficiency of material discharge from the crushing chamber and is a key wear part.",
+      "text_zh": "通过篦缝的尺寸和布置，影响物料排出破碎腔的效率，是关键耐磨件"
+    },
+    {
+      "image": "/assets/img/parts/hammer-crusher/palets.webp",
+      "title_ru": "Другие",
+      "title_en": "Other",
+      "title_zh": "其他",
+      "text_ru": "Рабочий орган молотковой дробилки. Подбираем вес, форму и материал под ваш материал.",
+      "text_en": "A working element of a hammer crusher. We select weight, shape and material for your material.",
+      "text_zh": "锤式破碎机的工作部件。根据您的物料选配重量、形状和材质。"
+    }
+  ],
+  "seo": {
+    "title": {
+      "ru": "Детали молотковой дробилки — TverDEX",
+      "en": "Hammer Crusher Parts — TverDEX",
+      "zh": "锤式破碎机配件 — TverDEX"
+    },
+    "description": {
+      "ru": "Детали молотковой дробилки: изготовление под заказ на собственном заводе, по чертежу, артикулу или фото.",
+      "en": "Hammer crusher parts: made to order at our own factory, from a drawing, part number or photo.",
+      "zh": "锤式破碎机配件：自有工厂定制生产，依据图纸、编号或照片。"
+    }
+  },
+  "s1": {
+    "img1": "/assets/img/parts/hammer-crusher/hero.webp",
+    "t1": {
+      "ru": "Продукция",
+      "en": "Products",
+      "zh": "产品"
+    },
+    "t2": {
+      "ru": "Детали молотковой дробилки",
+      "en": "Hammer crusher parts",
+      "zh": "锤式破碎机配件"
+    },
+    "t3": {
+      "ru": "Изготавливаем детали молотковых дробилок под заказ: по чертежу, артикулу или фотографии.",
+      "en": "We make hammer crusher parts to order: from a drawing, part number or photo.",
+      "zh": "我们按订单生产锤式破碎机配件：依据图纸、编号或照片。"
+    }
+  },
+  "s2": {
+    "t1": {
+      "ru": "Особенности и преимущества",
+      "en": "Features and Advantages",
+      "zh": "特点与优势"
+    },
+    "t2": {
+      "ru": "Прочность под ваш материал:",
+      "en": "Strength for your material:",
+      "zh": "适配您物料的强度："
+    },
+    "t3": {
+      "ru": "Молотки и решётки подбираем по материалу и нагрузкам — для известняка, угля и других материалов.",
+      "en": "We select hammers and grates by material and loads — for limestone, coal and other materials.",
+      "zh": "根据物料和载荷选配锤头和筛板——适用于石灰石、煤及其他物料。"
+    },
+    "t4": {
+      "ru": "Надёжное крепление:",
+      "en": "Reliable fastening:",
+      "zh": "紧固可靠："
+    },
+    "t5": {
+      "ru": "Пальцы, диски и бронеболты изготавливаем по чертежу или фото, чтобы молотки держались надёжно.",
+      "en": "Pins, discs and armor bolts are made from a drawing or photo so that the hammers stay firmly in place.",
+      "zh": "销轴、圆盘和护板螺栓依据图纸或照片制作，确保锤头固定牢靠。"
+    },
+    "t6": {
+      "ru": "Меньше простоев:",
+      "en": "Less downtime:",
+      "zh": "减少停机："
+    },
+    "t7": {
+      "ru": "Правильные размеры и материал помогают реже останавливать дробилку для замены молотков и решёток.",
+      "en": "The right dimensions and material mean fewer stops of the crusher to replace hammers and grates.",
+      "zh": "合适的尺寸和材料可减少因更换锤头和筛板而停机的次数。"
+    },
+    "t8": {
+      "ru": "Подбор:",
+      "en": "Selection:",
+      "zh": "选型："
+    },
+    "t9": {
+      "ru": "Нет чертежа —наши инженеры определят размеры.",
+      "en": "No drawing? Our engineers will determine the dimensions.",
+      "zh": "没有图纸？我们的工程师将确定尺寸。"
+    },
+    "t10": {
+      "ru": "Любые марки:",
+      "en": "Any brand:",
+      "zh": "适配任意品牌："
+    },
+    "t11": {
+      "ru": "Делаем детали молотковых дробилок разных производителей — достаточно модели, чертежа или фото.",
+      "en": "We make parts for hammer crushers of different manufacturers — a model, drawing or photo is enough.",
+      "zh": "可为不同厂家的锤式破碎机制作配件——提供型号、图纸或照片即可。"
+    },
+    "t12": {
+      "ru": "Изготовление под заказ:",
+      "en": "Made to order:",
+      "zh": "定制生产："
+    },
+    "t13": {
+      "ru": "Одну деталь или серию — на собственном заводе, срок согласуем заранее.",
+      "en": "A single part or a series — at our own factory, with lead time agreed in advance.",
+      "zh": "单件或批量——在自有工厂生产，交期提前约定。"
+    },
+    "img1": "/assets/img/parts/hammer-crusher/main.webp"
+  },
+  "s3": {
+    "t1": {
+      "ru": "Запчасти",
+      "en": "Spare Parts",
+      "zh": "配件"
+    }
+  }
+}

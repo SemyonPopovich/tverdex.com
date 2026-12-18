@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>{{t:seo.title}}</title>
+<meta name="description" content="{{t:seo.description}}">
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/i18n.css">
+<link rel="icon" href="assets/img/favicon.png" type="image/png">
+</head>
+<body class="home">
+
+<header>
+  <div class="header-inner">
+    <a href="index.html" class="logo">
+      <img src="assets/img/logo-mark-white.webp" alt="TverDEX" class="logo-mark">
+      <div><div class="logo-text">{{c:c1}}</div><div class="logo-sub">{{c:c2}}</div></div>
+    </a>
+    <nav class="main-nav">
+      <ul>
+        <li class="active"><a href="index.html">{{c:c3}}</a></li>
+        <li><a href="about.html">{{c:c4}}</a></li>
+        <li><a href="advantages.html">{{c:c5}}</a></li>
+        <li><a href="parts/index.html">{{c:c6}}</a></li>
+        <li><a href="technology.html">{{c:c7}}</a></li>
+        <li><a href="news.html">{{c:c8}}</a></li>
+        <li><a href="contacts.html">{{c:c9}}</a></li>
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <a href="contacts.html" class="header-cta">{{c:c10}}</a>
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button type="button" data-lang="ru" class="active" aria-pressed="true">{{c:c11}}</button>
+        <button type="button" data-lang="en" aria-pressed="false">{{c:c12}}</button>
+        <button type="button" data-lang="zh" aria-pressed="false">{{c:c13}}</button>
+      </div>
+    </div>
+    <button class="nav-toggle" aria-label="Меню">☰</button>
+  </div>
+</header>
+
+<section class="hero hero-carousel">
+  <!-- ФОТО HERO: assets/img/hero/1.jpg, 2.jpg, 3.webp — по одному фото на каждый слайд.
+       Нет файла — на этом слайде виден фон fabric.jpg. Тексты слайдов правьте ниже, внутри <div class="hero-panel">. -->
+  <div class="hero-slide active">
+    <img class="hero-bg" src="{{img:s1.img1}}" data-src-zh="assets/img/hero/1-zh.webp" data-src-en="assets/img/hero/1-en.webp">
+    <div class="hero-panel">
+      <div class="hero-eyebrow"><span class="dash"></span>{{t:s1.t1}}</div>
+      <h1>{{t:s1.t2}}<em></em></h1>
+      <p></p>
+      <div class="hero-actions">
+      <a href="contacts.html" class="btn-primary">{{t:s1.t3}}</a>
+      <a href="parts/index.html" class="btn-ghost">{{t:s1.t4}}</a>
+    </div>
+    </div>
+  </div>
+  <div class="hero-slide">
+    <img class="hero-bg" src="{{img:s1.img2}}" alt="" onerror="this.remove()">
+    <div class="hero-panel">
+      <div class="hero-eyebrow"><span class="dash"></span>{{t:s1.t5}}</div>
+      <h1>{{t:s1.t6}} <em> {{t:s1.t7}}</em></h1>
+      <p></p>
+      <div class="hero-actions">
+        <a href="contacts.html" class="btn-primary">{{t:s1.t8}}</a>
+        <a href="advantages.html" class="btn-ghost">{{t:s1.t9}}</a>
+      </div>
+    </div>
+  </div>
+  <div class="hero-slide">
+    <img class="hero-bg" src="{{img:s1.img3}}" alt="" onerror="this.remove()">
+    <div class="hero-panel">
+      <div class="hero-eyebrow"><span class="dash"></span>{{t:s1.t10}}</div>
+      <h1>{{t:s1.t11}} <em>{{t:s1.t12}}</em></h1>
+      <p></p>
+      <div class="hero-actions">
+        <a href="about.html" class="btn-primary">{{t:s1.t13}}</a>
+        <a href="contacts.html" class="btn-ghost">{{t:s1.t14}}</a>
+      </div>
+    </div>
+  </div>
+  <div class="hero-slide">
+    <img class="hero-bg" src="{{img:s1.img4}}" alt="" onerror="this.remove()">
+    <div class="hero-panel">
+      <div class="hero-eyebrow"><span class="dash"></span>{{t:s1.t15}}</div>
+      <h1> <em>{{t:s1.t16}} </em>{{t:s1.t17}}</h1>
+      <p></p>
+      <div class="hero-actions">
+      <a href="contacts.html" class="btn-primary">{{t:s1.t18}}</a>
+      <a href="parts/index.html" class="btn-ghost">{{t:s1.t19}}</a>
+    </div> 
+    </div>
+  </div>
+  <div class="hero-slide">
+    <img class="hero-bg" src="{{img:s1.img5}}" alt="" onerror="this.remove()">
+    <div class="hero-panel">
+      <div class="hero-eyebrow"><span class="dash"></span>{{t:s1.t20}}</div>
+      <h1> <em>{{t:s1.t21}} </em>{{t:s1.t22}}</h1>
+      <p></p>
+      <div class="hero-actions">
+      <a href="contacts.html" class="btn-primary">{{t:s1.t23}}</a>
+      <a href="parts/index.html" class="btn-ghost">{{t:s1.t24}}</a>
+    </div> 
+    </div>
+  </div>
+  
+  <button class="hero-arrow hero-prev" type="button" aria-label="Предыдущее фото"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button>
+  <button class="hero-arrow hero-next" type="button" aria-label="Следующее фото"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></button>
+  <a class="hero-scroll" href="#intro" aria-label="Прокрутить вниз"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 5l6 6 6-6"/><path d="M6 12l6 6 6-6"/></svg></a>
+</section>
+
+<section class="intro-video" id="intro">
+  <div class="intro-video-media">
+    <!-- ВИДЕО: положите файл assets/video/hero.mp4 и обложку assets/video/hero-poster.png -->
+    <video controls preload="none" playsinline poster="assets/video/hero-poster.png">
+      <source src="assets/video/hero.webm" type="video/mp4">
+    </video>
+  </div>
+  <div class="intro-video-text">
+    <span class="section-tag">{{t:s2.t1}}</span>
+    <h2>{{t:s2.t2}}</h2>
+    <p>{{t:s2.t3}}</p>
+    <p>{{t:s2.t4}}</p>
+    <ul class="intro-facts">
+      <li><b>{{t:s2.t5}}</b> {{t:s2.t6}}</li>
+      <li><b>{{t:s2.t7}}</b>{{t:s2.t8}}</li>
+      <li><b>{{t:s2.t9}}</b>{{t:s2.t10}}</li>
+    </ul>
+    <a href="about.html" class="btn-outline-dark">{{t:s2.t11}}</a>
+  </div>
+</section>
+
+<section id="parts">
+  <div class="wrap">
+    <div class="section-head">
+      <div><span class="section-tag">{{t:s3.t1}}</span><h2>{{t:s3.t2}}</h2></div>
+      <p></p>
+    </div>
+    <div class="home-parts">
+      <a class="home-part" href="parts/index.html">
+        <!-- ФОТО: assets/img/parts-home/plita.webp -->
+        <div class="cat-photo">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9"/><path d="M9 9l6 6M15 9l-6 6"/></svg>
+          <span>Фото</span>
+          <img src="{{img:s3.img1}}" alt="Плита" onerror="this.remove()">
+        </div>
+        <span class="home-part-name">{{t:s3.t3}}</span>
+      </a>
+      <a class="home-part" href="parts/index.html">
+        <!-- ФОТО: assets/img/parts-home/futerovka.webp -->
+        <div class="cat-photo">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9"/><path d="M9 9l6 6M15 9l-6 6"/></svg>
+          <span>Фото</span>
+          <img src="{{img:s3.img2}}" alt="Футеровка" onerror="this.remove()">
+        </div>
+        <span class="home-part-name">{{t:s3.t4}}</span>
+      </a>
+      <a class="home-part" href="parts/index.html">
+        <!-- ФОТО: assets/img/parts-home/plita-otrazhatelnaya.webp -->
+        <div class="cat-photo">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9"/><path d="M9 9l6 6M15 9l-6 6"/></svg>
+          <span>Фото</span>
+          <img src="{{img:s3.img3}}" alt="Броня" onerror="this.remove()">
+        </div>
+        <span class="home-part-name">{{t:s3.t5}}</span>
+      </a>
+      <a class="home-part" href="parts/index.html">
+        <!-- ФОТО: assets/img/parts-home/plita-drobyaschaya.webp -->
+        <div class="cat-photo">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9"/><path d="M9 9l6 6M15 9l-6 6"/></svg>
+          <span>Фото</span>
+          <img src="{{img:s3.img4}}" alt="Била" onerror="this.remove()">
+        </div>
+        <span class="home-part-name">{{t:s3.t6}}</span>
+      </a>
+      <a class="home-part" href="parts/index.html">
+        <!-- ФОТО: assets/img/parts-home/hammers.webp -->
+        <div class="cat-photo">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9"/><path d="M9 9l6 6M15 9l-6 6"/></svg>
+          <span>Фото</span>
+          <img src="{{img:s3.img5}}" alt="Молотки" onerror="this.remove()">
+        </div>
+        <span class="home-part-name">{{t:s3.t7}}</span>
+      </a>
+      <a class="home-part" href="parts/index.html">
+        <!-- ФОТО: assets/img/parts-home/mill liners.webp -->
+        <div class="cat-photo">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9"/><path d="M9 9l6 6M15 9l-6 6"/></svg>
+          <span>Фото</span>
+          <img src="{{img:s3.img6}}" alt="Мельницы" onerror="this.remove()">
+        </div>
+        <span class="home-part-name">{{t:s3.t8}}</span>
+      </a>
+      <a class="home-part" href="parts/index.html">
+        <!-- ФОТО: assets/img/parts-home/screen parts.webp -->
+        <div class="cat-photo">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9"/><path d="M9 9l6 6M15 9l-6 6"/></svg>
+          <span>Фото</span>
+          <img src="{{img:s3.img7}}" alt="Обечайка валка" onerror="this.remove()">
+        </div>
+        <span class="home-part-name">{{t:s3.t9}}</span>
+      </a>
+      <a class="home-part" href="parts/index.html">
+        <!-- ФОТО: assets/img/parts-home/val.webp -->
+        <div class="cat-photo">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9"/><path d="M9 9l6 6M15 9l-6 6"/></svg>
+          <span>Фото</span>
+          <img src="{{img:s3.img8}}" alt="Другие запчасти" onerror="this.remove()">
+        </div>
+        <span class="home-part-name">{{t:s3.t10}}</span>
+      </a>
+    </div>
+    <div style="margin-top:32px;"><a href="parts/index.html" class="btn-outline-dark">{{t:s3.t11}}</a></div>
+  </div>
+</section>
+
+<div class="lightbox" role="dialog" aria-modal="true" aria-label="Просмотр фото">
+  <button class="lb-close" aria-label="Закрыть">✕</button>
+  <button class="lb-nav lb-prev" aria-label="Назад">‹</button>
+  <img src="{{img:s3.img9}}" alt="">
+  <button class="lb-nav lb-next" aria-label="Вперёд">›</button>
+</div>
+
+<section class="tech-section">
+<div class="wrap">
+  <p class="section-tag">{{t:s4.t1}}</p>
+  <h1>{{t:s4.t2}}</h1>
+
+  <div class="tech-grid">
+
+    <div class="tech-card">
+      <div class="tech-card__img">
+        <img src="{{img:s4.img1}}" alt="Высокопрочные сплавные стержни">
+      </div>
+      <h3 class="tech-card__title">{{t:s4.t3}}</h3>
+      <p class="tech-card__desc">{{t:s4.t4}}</p>
+    </div>
+
+    <div class="tech-card">
+      <div class="tech-card__img">
+        <img src="{{img:s4.img2}}" alt="Процесс горячей запрессовки">
+      </div>
+      <h3 class="tech-card__title">{{t:s4.t5}}</h3>
+      <p class="tech-card__desc">{{t:s4.t6}}</p>
+    </div>
+
+    <div class="tech-card">
+      <div class="tech-card__img">
+        <img src="{{img:s4.img3}}" alt="Готовая деталь">
+      </div>
+      <h3 class="tech-card__title">{{t:s4.t7}}</h3>
+      <p class="tech-card__desc">{{t:s4.t8}}</p>
+    </div>
+
+    <div class="tech-card">
+      <div class="tech-card__img">
+        <img src="{{img:s4.img4}}" alt="Надежная защита от износа">
+      </div>
+      <h3 class="tech-card__title">{{t:s4.t9}}</h3>
+      <p class="tech-card__desc">{{t:s4.t10}}</p>
+    </div>
+  </div>
+  <div class="section-more">
+    <a href="technology.html" class="btn-outline-dark">{{t:s4.t11}}</a>
+  </div>
+</div>
+</section>
+
+<section id="news">
+  <div class="wrap">
+    <div class="section-head">
+      <div><span class="section-tag">{{t:s5.t1}}</span><h2>{{t:s5.t2}}</h2></div>
+      <p>{{t:s5.t3}}</p>
+    </div>
+    <div class="news-grid" data-cms-news data-limit="3">
+{{news:3}}
+    </div>
+    <div style="margin-top:32px;"><a href="news.html" class="btn-outline-dark">{{t:s5.t4}}</a></div>
+  </div>
+</section>
+
+<section class="why" id="advantages">
+  <div class="wrap">
+    <div class="section-head">
+      <div><span class="section-tag">{{t:s6.t1}}</span><h2>{{t:s6.t2}}</h2></div>
+    </div>
+    <div class="why-grid">
+      <ul class="why-list">
+        <li><span class="why-num">{{t:s6.t3}}</span><div><h4>{{t:s6.t4}}</h4><p>{{t:s6.t5}}</p></div></li>
+        <li><span class="why-num">{{t:s6.t6}}</span><div><h4>{{t:s6.t7}}</h4><p>{{t:s6.t8}}</p></div></li>
+        <li><span class="why-num">{{t:s6.t9}}</span><div><h4>{{t:s6.t10}}</h4><p>{{t:s6.t11}}</p></div></li>
+        <li><span class="why-num">{{t:s6.t12}}</span><div><h4>{{t:s6.t13}}</h4><p>{{t:s6.t14}}</p></div></li>
+      </ul>
+      <div class="why-visual">
+        <div>
+          <h3>{{t:s6.t15}}</h3>
+          <p>{{t:s6.t16}}</p>
+        </div>
+        <div class="flag-row"><span>{{t:s6.t17}}</span><span>{{t:s6.t18}}</span></div>
+      </div>
+    </div>
+    <div style="margin-top:36px;"><a href="advantages.html" class="btn-outline-dark">{{t:s6.t19}}</a></div>
+  </div>
+</section>
+
+<section class="cta-band">
+  <div class="wrap">
+    <div><h2>{{c:c14}}</h2><p>{{c:c15}}</p></div>
+    <div class="cta-actions">
+      <a href="contacts.html" class="btn-white">{{c:c10}}</a>
+      <div class="msg-icons on-color">
+        <a class="msg-icon" href="https://t.me/+8618930662616" target="_blank" rel="noopener" aria-label="Telegram"><img src="assets/img/messengers/telegram.webp" alt="Telegram"></a>
+        <a class="msg-icon" href="https://wa.me/8618930662616" target="_blank" rel="noopener" aria-label="WhatsApp"><img src="assets/img/messengers/whatsapp.webp" alt="WhatsApp"></a>
+        <a class="msg-icon" href="#" data-wechat="+86 189 3066 2616"><img src="assets/img/messengers/wechat.webp" alt="WeChat"></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="wc-modal" role="dialog" aria-modal="true">
+  <div class="wc-box">
+    <button class="wc-close" type="button" aria-label="Закрыть">✕</button>
+    <img src="assets/img/messengers/wechat.webp" alt="WeChat" class="wc-logo">
+    <p class="wc-text">{{c:c16}}</p>
+    <div class="wc-num"></div>
+  </div>
+</div>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div style="text-align:center;">
+        <img src="assets/img/logo-full-white.webp"alt="TverDEX"style="height:56px;display:block;margin:0 auto 12px;">
+         <p style="max-width:280px;margin:0 auto;color:var(--steel-600);">{{c:c17}}</p>   
+      </div>
+      <div><h5>{{c:c18}}</h5><ul>
+        <li><a href="about.html">{{c:c4}}</a></li>
+        <li><a href="advantages.html">{{c:c5}}</a></li>
+        <li><a href="news.html">{{c:c8}}</a></li>
+      </ul></div>
+      <div><h5>{{c:c19}}</h5><ul>
+        <li><a href="parts/index.html">{{c:c20}}</a></li>
+        <li><a href="parts/index.html#top">{{c:c21}}</a></li>
+        <li><a href="contacts.html">{{c:c22}}</a></li>
+      </ul></div>
+      <div><h5>{{c:c9}}</h5><ul><li><span>{{c:c23}}</span> {{c:c24}}</li><li><span>{{c:c25}}</span> {{c:c26}}</li></ul></div>
+    </div>
+    <div class="footer-bottom"><span>{{c:c27}}</span></div>
+  </div>
+</footer>
+
+<script src="assets/js/main.js"></script>
+<script src="assets/js/cms-data.js"></script>
+<script src="assets/js/hero-slider.js"></script>
+<script src="assets/js/i18n.js"></script>
+</body>
+</html>

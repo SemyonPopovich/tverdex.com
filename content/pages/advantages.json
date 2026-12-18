@@ -1,0 +1,136 @@
+{
+  "seo": {
+    "title": {
+      "ru": "Наши преимущества — TverDEX",
+      "en": "Our Advantages — TverDEX",
+      "zh": "我们的优势 — TverDEX"
+    },
+    "description": {
+      "ru": "Почему карьеры и ГОКи выбирают запчасти TverDEX: собственное производство под заказ, подбор размера по фото, гарантия, поддержка на русском языке.",
+      "en": "Why quarries and mining plants choose TverDEX spare parts: in-house made-to-order production, size selection by photo, warranty, support in Russian.",
+      "zh": "采石场和矿山企业为何选择 TverDEX 配件：自有工厂定制生产、凭照片确定尺寸、质保、俄语支持。"
+    }
+  },
+  "s1": {
+    "img1": "/assets/img/mainpg-hero/advantages.webp",
+    "t1": {
+      "ru": "Почему карьеры и ГОКи выбирают запчасти TverDEX",
+      "en": "Why quarries and mining plants choose TverDEX spare parts",
+      "zh": "采石场和矿山企业为何选择 TverDEX 配件"
+    }
+  },
+  "s2": {
+    "img1": "/assets/img/advantages/1.webp",
+    "t1": {
+      "ru": "01",
+      "en": "",
+      "zh": ""
+    },
+    "t2": {
+      "ru": "Собственное производство",
+      "en": "Own production",
+      "zh": "自有生产"
+    },
+    "t3": {
+      "ru": "Все запчасти изготавливаем на своём заводе в Китае — от литья и термообработки до финальной сборки. Это даёт контроль над качеством, сроками и ценой без наценки посредников.",
+      "en": "We make all spare parts at our own factory in China — from casting and heat treatment to final assembly. This gives us control over quality, lead times and price, with no intermediary markup.",
+      "zh": "所有配件均在中国自有工厂生产——从铸造、热处理到最终装配。我们由此掌控质量、交期和价格，没有中间商加价。"
+    },
+    "img2": "/assets/img/advantages/2.webp",
+    "t4": {
+      "ru": "02",
+      "en": "",
+      "zh": ""
+    },
+    "t5": {
+      "ru": "Производственные возможности",
+      "en": "Production Capabilities",
+      "zh": "生产能力"
+    },
+    "t6": {
+      "ru": "Наша производственная база располагает полной линией обработки песка и формовки, двумя среднечастотными электропечами по 380 кг и двумя — по 2 т. Годовая мощность — 4000 т отливок. Имеются отдельная линия термообработки высокомарганцевой стали (водяная закалка) и линия закалки высокохромистого чугуна. 21 термическая печь, 10 токарных станков с ЧПУ вертикального типа, 4 продольно-фрезерных станка, 8 дробеструйных машин.",
+      "en": "Our production base has a complete sand-processing and molding line, two 380 kg medium-frequency electric furnaces and two 2-ton furnaces. Annual capacity is 4,000 tons of castings. There is a separate heat-treatment line for high-manganese steel (water quenching) and a quenching line for high-chromium cast iron, 21 heat treatment furnaces, 10 CNC vertical lathes, 4 gantry milling machines, 8 shot blasting machines",
+      "zh": "我们的生产基地拥有完整的砂处理和造型生产线，两台 380 公斤中频电炉和两台 2 吨中频电炉，年产能 4000 吨铸件，21台热处理炉，10台数控立车，4台龙门铣床，8台抛丸机，另设高锰钢热处理线（水韧处理）和高铬铸铁淬火线。"
+    },
+    "img3": "/assets/img/advantages/3.webp",
+    "t7": {
+      "ru": "03",
+      "en": "",
+      "zh": ""
+    },
+    "t8": {
+      "ru": "Широкий каталог",
+      "en": "Wide Catalog",
+      "zh": "丰富目录"
+    },
+    "t9": {
+      "ru": "Широкий ассортимент — от дробящих плит и футеровки до валов, подшипников и мельниц — для различных марок дробильного оборудования.",
+      "en": "A wide range — from crushing plates and liners to shafts, bearings and mills — for different brands of crushing equipment.",
+      "zh": "品类丰富——从破碎板、衬板到轴、轴承和磨机——适用于各品牌破碎设备。"
+    },
+    "img4": "/assets/img/advantages/4.webp",
+    "t10": {
+      "ru": "04",
+      "en": "",
+      "zh": ""
+    },
+    "t11": {
+      "ru": "Профессиональная техническая поддержка",
+      "en": "Professional Technical Support",
+      "zh": "专业技术支持"
+    },
+    "t12": {
+      "ru": "Профессиональная техническая поддержка: индивидуальные решения с учётом специфики продукции для продления срока службы запчастей; консультации инженеров по размерам специальных деталей. Часть продукции в наличии, возможен заказ по чертежам, артикулу и фотографии — без пересорта и несовпадения размеров.",
+      "en": "Professional technical support: individual solutions that take product specifics into account to extend the service life of spare parts; engineer consultations on the dimensions of special parts. Part of the range is in stock; orders are possible by drawings, part number and photo — with no mix-ups or dimension mismatches.",
+      "zh": "专业技术支持：结合产品特点提供个性化方案，延长配件使用寿命；工程师提供特殊配件尺寸咨询。部分产品有现货，也可按图纸、编号和照片下单——避免发错货和尺寸不符。"
+    },
+    "img5": "/assets/img/advantages/5.webp",
+    "t13": {
+      "ru": "05",
+      "en": "",
+      "zh": ""
+    },
+    "t14": {
+      "ru": "Поддерживаем различные способы оплаты",
+      "en": "We support various payment methods.",
+      "zh": "支持多种付款方式。"
+    },
+    "t15": {
+      "ru": "Компания TverDEX работает на международном рынке и поддерживает оплату в долларах США, рублях и юанях. Свяжитесь с нами, чтобы обсудить удобные условия оплаты и сотрудничества!",
+      "en": "TverDEX works in the international market and accepts payment in US dollars, rubles and yuan. Contact us to discuss convenient payment and cooperation terms!",
+      "zh": "TverDEX 面向国际市场，支持美元、卢布和人民币付款。欢迎联系我们，洽谈方便的付款和合作条件！"
+    },
+    "img6": "/assets/img/advantages/6.webp",
+    "t16": {
+      "ru": "06",
+      "en": "",
+      "zh": ""
+    },
+    "t17": {
+      "ru": "Соответствие различным требованиям",
+      "en": "Meeting Different Requirements",
+      "zh": "满足不同要求"
+    },
+    "t18": {
+      "ru": "Мы располагаем первоклассной командой профессиональных технических специалистов и приглашаем известных экспертов и учёных для проведения лекций и обучения наших руководителей и технических специалистов, благодаря чему производимые нами отливки могут удовлетворять различные потребности клиентов.",
+      "en": "We have a top-tier professional technical team, and invite renowned experts and scholars to give lectures and training to our management and technical personnel, so that the castings we produce can meet the different needs of our customers.",
+      "zh": "拥有拔尖的专业技术团队，邀请著名专家学者为公司管理人员和技术人员授课讲学，生产的铸件能够满足客户的不同需求"
+    },
+    "img7": "/assets/img/advantages/7.webp",
+    "t19": {
+      "ru": "07",
+      "en": "",
+      "zh": ""
+    },
+    "t20": {
+      "ru": "Зрелый контроль качества",
+      "en": "Mature Quality Control",
+      "zh": "成熟的质量控制"
+    },
+    "t21": {
+      "ru": "Мы осуществляем проверку от химического состава до размеров, располагая совершенной системой контроля качества. И помогаем определить причину повышенного износа и подобрать более стойкие материалы для конкретных условий эксплуатации.",
+      "en": "We inspect everything from chemical composition to dimensions, with a well-developed quality control system. We also help identify the cause of excessive wear and choose more durable materials for specific operating conditions.",
+      "zh": "我们拥有完善的质量控制体系，从化学成分到尺寸全面检验。同时协助查明过度磨损的原因，并根据具体工况选用更耐用的材料。"
+    }
+  }
+}

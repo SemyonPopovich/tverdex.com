@@ -1,0 +1,136 @@
+{
+  "rows": [
+    {
+      "image": "/assets/img/parts/other-mill/koltso.webp",
+      "title_ru": "Размольный валок",
+      "title_en": "Grinding roller",
+      "title_zh": "磨辊",
+      "text_ru": "Рабочий орган мельницы, измельчающий материал истиранием и давлением. Подбираем размеры и материал под вашу технику.",
+      "text_en": "The working element of a mill that grinds material by abrasion and pressure. We select dimensions and material for your equipment.",
+      "text_zh": "磨机的工作部件，通过碾磨和挤压粉碎物料。根据您的设备选配尺寸和材料。"
+    },
+    {
+      "image": "/assets/img/parts/other-mill/futerovka.webp",
+      "title_ru": "Футеровка",
+      "title_en": "Liner",
+      "title_zh": "衬板",
+      "text_ru": "Защищает корпус и рабочие поверхности от абразивного износа. Делаем комплектами под вашу модель.",
+      "text_en": "Protects the shell and working surfaces from abrasive wear. Made in sets for your model.",
+      "text_zh": "保护筒体和工作表面免受磨料磨损。按您的型号成套制作。"
+    },
+    {
+      "image": "/assets/img/parts/other-mill/plita.webp",
+      "title_ru": "Шнек",
+      "title_en": "Screw / auger",
+      "title_zh": "螺旋",
+      "text_ru": "Перемещает материал за счёт вращения и подвергается абразивному износу. Изготавливаем под вашу модель с нужным шагом и диаметром.",
+      "text_en": "Moves material by rotation and is subject to abrasive wear. Made for your model with the required pitch and diameter.",
+      "text_zh": "通过旋转输送物料，易受磨料磨损。按您的型号制作所需螺距和直径。"
+    }
+  ],
+  "seo": {
+    "title": {
+      "ru": "Детали для других типов мельниц — TverDEX",
+      "en": "Parts for Other Types of Mills — TverDEX",
+      "zh": "其他类型磨机配件 — TverDEX"
+    },
+    "description": {
+      "ru": "Детали для других типов мельниц: изготовление под заказ на собственном заводе, по чертежу, артикулу или фото.",
+      "en": "Parts for other types of mills: made to order at our own factory, from a drawing, part number or photo.",
+      "zh": "其他类型磨机配件：自有工厂定制生产，依据图纸、编号或照片。"
+    }
+  },
+  "s1": {
+    "img1": "/assets/img/parts/other-mill/hero.webp",
+    "t1": {
+      "ru": "Продукция",
+      "en": "Products",
+      "zh": "产品"
+    },
+    "t2": {
+      "ru": "Детали для других типов мельниц",
+      "en": "Parts for other types of mills",
+      "zh": "其他类型磨机配件"
+    },
+    "t3": {
+      "ru": "Изготавливаем детали других типов мельниц под заказ: по чертежу, артикулу или фотографии.",
+      "en": "We make parts for other types of mills to order: from a drawing, part number or photo.",
+      "zh": "我们按订单生产其他类型磨机配件：依据图纸、编号或照片。"
+    }
+  },
+  "s2": {
+    "t1": {
+      "ru": "Особенности и преимущества",
+      "en": "Features and Advantages",
+      "zh": "特点与优势"
+    },
+    "t2": {
+      "ru": "Детали для разных типов мельниц:",
+      "en": "Parts for different types of mills:",
+      "zh": "适配多种磨机的配件："
+    },
+    "t3": {
+      "ru": "Ролики, кольца, плиты и футеровку делаем для вертикальных, трапециевидных мельниц и мельниц высокого давления.",
+      "en": "We make rollers, rings, plates and liners for vertical mills, trapezium mills and high-pressure mills.",
+      "zh": "可生产立磨、梯形磨和高压磨用的磨辊、磨环、板件和衬板。"
+    },
+    "t4": {
+      "ru": "Износостойкость под сырьё:",
+      "en": "Wear resistance for your raw material:",
+      "zh": "适配物料的耐磨性："
+    },
+    "t5": {
+      "ru": "Материал подбираем с учётом твёрдости и абразивности измельчаемого сырья.",
+      "en": "We select the material taking into account the hardness and abrasiveness of the raw material being ground.",
+      "zh": "根据被磨物料的硬度和磨蚀性选择材料。"
+    },
+    "t6": {
+      "ru": "Точная посадка:",
+      "en": "Precise fit:",
+      "zh": "安装精准："
+    },
+    "t7": {
+      "ru": "Детали делаем по чертежу или фото, чтобы они подходили вашей мельнице без доработки.",
+      "en": "Parts are made from a drawing or photo so that they fit your mill without rework.",
+      "zh": "配件依据图纸或照片制作，装到您的磨机上无需再加工。"
+    },
+    "t8": {
+      "ru": "Подбор:",
+      "en": "Selection:",
+      "zh": "选型："
+    },
+    "t9": {
+      "ru": "Нет чертежа —наши инженеры определят размеры.",
+      "en": "No drawing? Our engineers will determine the dimensions.",
+      "zh": "没有图纸？我们的工程师将确定尺寸。"
+    },
+    "t10": {
+      "ru": "Любые марки:",
+      "en": "Any brand:",
+      "zh": "适配任意品牌："
+    },
+    "t11": {
+      "ru": "Делаем детали других типов мельниц разных производителей — достаточно модели, чертежа или фото.",
+      "en": "We make parts for other types of mills of different manufacturers — a model, drawing or photo is enough.",
+      "zh": "可为不同厂家的其他类型磨机制作配件——提供型号、图纸或照片即可。"
+    },
+    "t12": {
+      "ru": "Изготовление под заказ:",
+      "en": "Made to order:",
+      "zh": "定制生产："
+    },
+    "t13": {
+      "ru": "Одну деталь или серию — на собственном заводе, срок согласуем заранее.",
+      "en": "A single part or a series — at our own factory, with lead time agreed in advance.",
+      "zh": "单件或批量——在自有工厂生产，交期提前约定。"
+    },
+    "img1": "/assets/img/parts/other-mill/main.webp"
+  },
+  "s3": {
+    "t1": {
+      "ru": "Запчасти",
+      "en": "Spare Parts",
+      "zh": "配件"
+    }
+  }
+}
