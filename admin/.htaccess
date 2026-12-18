@@ -1,0 +1,4 @@
+AddType text/yaml .yml .yaml
+<FilesMatch "\.(yml|yaml)$">
+  Header set Cache-Control "no-cache"
+</FilesMatch>
